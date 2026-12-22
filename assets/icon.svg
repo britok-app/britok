@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><defs><linearGradient id="ga4" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#14B8A6"/><stop offset="1" stop-color="#2563EB"/></linearGradient></defs>
+  <rect x="16" y="16" width="480" height="480" rx="112" fill="url(#ga4)"/>
+  <path d="M92 356 Q256 -120 420 356" fill="none" stroke="#fff" stroke-width="24" stroke-linecap="round"/>
+  <g fill="#fff"><rect x="126" y="306" width="20" height="44" rx="10"/><rect x="166" y="254" width="20" height="96" rx="10"/><rect x="206" y="286" width="20" height="64" rx="10"/><rect x="246" y="200" width="20" height="150" rx="10"/><rect x="286" y="266" width="20" height="84" rx="10"/><rect x="326" y="232" width="20" height="118" rx="10"/><rect x="366" y="298" width="20" height="52" rx="10"/><rect x="60" y="352" width="392" height="30" rx="15"/></g>
+  </svg>
