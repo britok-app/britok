@@ -8,6 +8,6 @@ window.BRITOK = {
   repo: 'britok',
   version: '0.3.0',
   contact: '',
-  win: { file: 'Britok-Setup-x64.exe', size: '', ready: false },
+  win: { file: 'Britok-Setup-x64.exe', size: '222MB', ready: true },
   mac: { file: 'Britok-mac-arm64.dmg', size: '', ready: false },
 };
