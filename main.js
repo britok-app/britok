@@ -71,17 +71,19 @@
   /* ---------------------------------------------------------------- 첫 화면: 다리를 건너는 말 */
   const stage = document.getElementById('stage');
   if (!stage) return;
-  // 번역문은 앱을 시험하면서 실제로 나온 결과입니다.
+  // ko → out 은 앱을 시험하면서 실제로 나온 결과입니다.
+  // back → backKo (팀원 말 → 한국어) 는 아직 개발 중인 기능의 예시라서 화면에도 '개발 중인 기능 예시'를 붙입니다.
   const LINES = [
-    { ko: '미드에 한 명 보여', to: '영어', lang: 'en', out: "There's one spotted in mid." },
-    { ko: '오퍼 있으니까 미드 조심해', to: '중국어', lang: 'zh-Hans', out: '有大狙，中路要小心。' },
-    { ko: '나 체력 10 남았어. 힐 좀 줘', to: '일본어', lang: 'ja', out: '俺のHPは10残ってる。ヒールをちょっとくれ。' },
+    { ko: '미드에 한 명 보여', to: '영어', lang: 'en', out: "There's one spotted in mid.", back: 'Got it. I will smoke mid.', backKo: '알겠어. 미드에 연막 칠게.' },
+    { ko: '오퍼 있으니까 미드 조심해', to: '중국어', lang: 'zh-Hans', out: '有大狙，中路要小心。', back: '收到，我们走B吧。', backKo: '알았어, 우리 B로 가자.' },
+    { ko: '나 체력 10 남았어. 힐 좀 줘', to: '일본어', lang: 'ja', out: '俺のHPは10残ってる。ヒールをちょっとくれ。', back: '了解、今行く。', backKo: '알겠어, 지금 갈게.' },
   ];
   const NS = 'http://www.w3.org/2000/svg';
   const W = 1200, BASE = 268, L0 = 40, R0 = 1160, PEAK = 16;
   const bars = document.getElementById('bars'), dot = document.getElementById('dot'), glow = document.getElementById('glow');
   const src = document.getElementById('src'), out = document.getElementById('out');
-  const toA = document.getElementById('to-a'), toB = document.getElementById('to-b');
+  const toA = document.getElementById('to-a');
+  const srcL = document.getElementById('src-l'), outL = document.getElementById('out-l'), backTag = document.getElementById('back-tag');
   const btn = document.getElementById('stage-btn');
   const N = 57, B = [];
   const archY = (x) => { const u = (x - L0) / (R0 - L0); return BASE - 4 * (BASE - PEAK) * u * (1 - u); };
@@ -112,29 +114,34 @@
     dot.setAttribute('opacity', a); glow.setAttribute('opacity', a * 0.3);
   }
   const ease = (x) => (x < 0.5 ? 2 * x * x : 1 - Math.pow(-2 * x + 2, 2) / 2);
-  function setLine(l) {
-    src.textContent = l.ko;
-    out.textContent = l.out; out.lang = l.lang;
-    toA.textContent = l.to; toB.textContent = l.to;
+  function setLine(l, back) {
+    src.textContent = back ? l.backKo : l.ko;
+    out.textContent = back ? l.back : l.out; out.lang = l.lang;
+    srcL.textContent = back ? '내가 듣는 음성, 한국어' : '내가 한 말, 한국어';
+    outL.textContent = (back ? '팀원이 한 말, ' : '팀원이 듣는 음성, ') + l.to;
+    backTag.hidden = !back;
+    toA.textContent = l.to;
   }
   const T = { say: 2.0, cross: 0.79, play: 2.6, rest: 0.9 };
   const TOTAL = T.say + T.cross + T.play + T.rest;
-  let n = 0, t0 = 0, held = 0, playing = false, visible = true, raf = 0;
+  let n = 0, back = false, t0 = 0, held = 0, playing = false, visible = true, raf = 0;
   function frame(ms) {
     raf = 0;
     if (!playing || !visible) return;
     const now = ms / 1000;
     if (!t0) t0 = now - held;
     let t = now - t0;
-    if (t >= TOTAL) { n = (n + 1) % LINES.length; t0 = now; t = 0; setLine(LINES[n]); }
+    if (t >= TOTAL) { if (back) n = (n + 1) % LINES.length; back = !back; t0 = now; t = 0; setLine(LINES[n], back); }
     held = t;
     const said = t < T.say, crossing = !said && t < T.say + T.cross;
     const spoken = !said && !crossing;
-    src.parentNode.classList.toggle('dim', false);
-    out.parentNode.classList.toggle('dim', !spoken);
-    if (said) { paint(0.1 + 0.12 * (t / T.say), Math.min(1, t * 4), now); moveDot(0, 0); }
-    else if (crossing) { const u = ease((t - T.say) / T.cross); paint(0.22 + 0.58 * u, 0.55, now); moveDot(u, 1); }
-    else { const s = t - T.say - T.cross; paint(0.8 + 0.1 * Math.min(1, s / T.play), s < T.play ? 1 : 0, now); moveDot(1, 0); }
+    const from = back ? out : src, to = back ? src : out;
+    const at = (u) => (back ? 1 - u : u);      // 돌아오는 말은 오른쪽에서 왼쪽으로
+    from.parentNode.classList.toggle('dim', false);
+    to.parentNode.classList.toggle('dim', !spoken);
+    if (said) { paint(at(0.1 + 0.12 * (t / T.say)), Math.min(1, t * 4), now); moveDot(at(0), 0); }
+    else if (crossing) { const u = ease((t - T.say) / T.cross); paint(at(0.22 + 0.58 * u), 0.55, now); moveDot(at(u), 1); }
+    else { const s = t - T.say - T.cross; paint(at(0.8 + 0.1 * Math.min(1, s / T.play)), s < T.play ? 1 : 0, now); moveDot(at(1), 0); }
     raf = requestAnimationFrame(frame);
   }
   function run(on) {

@@ -202,3 +202,24 @@ kbd, .k { font: 600 15px/1 'Pretendard', sans-serif; color: var(--text); backgro
   html { scroll-behavior: auto; }
   * { transition: none !important; }
 }
+
+/* 양방향 다리 */
+.hero h1 .ln { display: block; }
+.soon { display: inline-block; font: 600 15px/1 'Pretendard', sans-serif; letter-spacing: 0; color: #ffd479; border: 1px solid rgba(255, 212, 121, .45); border-radius: 7px; padding: 7px 10px; vertical-align: middle; white-space: nowrap; }
+.stage { position: relative; }
+.stage-soon { position: absolute; left: 50%; top: 24%; transform: translateX(-50%); }
+.stage-soon[hidden] { display: none; }
+.lanes { margin-top: 44px; display: grid; grid-template-columns: 1fr 1fr; border-top: 4px solid; border-image: linear-gradient(90deg, #2dd4bf, #3b82f6) 1; }
+.lane { padding: 26px 40px 4px 0; }
+.lane + .lane { padding: 26px 0 4px 40px; border-left: 1px solid rgba(255, 255, 255, .1); }
+.lane h3 { font-size: 22px; margin: 0 0 8px; }
+.lane p { margin: 0 0 14px; }
+.lane b { font-size: 15px; }
+.lane.go b { color: #2dd4bf; }
+.lane.back b { color: #ffd479; }
+@media (max-width: 720px) {
+  .lanes { grid-template-columns: 1fr; }
+  .lane, .lane + .lane { padding: 22px 0; border-left: 0; }
+  .lane + .lane { border-top: 1px solid rgba(255, 255, 255, .1); }
+  .stage-soon { top: 22px; font-size: 12px; padding: 5px 8px; }
+}
