@@ -1,0 +1,139 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Britok | 한국어로 말하면 상대 언어로 들려요</title>
+<meta name="description" content="한국어로 말하고 멈추면 상대 언어 음성으로 바꿔 게임 보이스챗과 디스코드에 보내는 PC 앱입니다.">
+<meta name="theme-color" content="#0a0c10">
+<link rel="icon" href="assets/favicon.ico" sizes="any">
+<link rel="icon" href="assets/icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="assets/icon-512.png">
+<link rel="preload" href="assets/pretendard.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Britok | 한국어로 말하면 상대 언어로 들려요">
+<meta property="og:description" content="말을 멈추는 순간 번역해서 게임 보이스챗으로 보냅니다. 윈도우 베타.">
+<meta property="og:image" content="https://britok-app.github.io/britok/assets/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+</head>
+<body>
+<a class="skip" href="#main">본문으로 건너뛰기</a>
+<header class="top"><div class="wrap">
+  <a class="logo" href="./" aria-label="Britok 첫 화면"><img class="i" src="assets/icon.svg" alt="" width="32" height="32"><img class="w" src="assets/wordmark.svg" alt="" width="77" height="23"></a>
+  <span class="beta">BETA</span>
+  <nav class="nav" aria-label="주요 메뉴">
+    <a class="opt" href="./#how">작동 방식</a>
+    <a class="opt" href="./#voice">목소리</a>
+    <a href="guide.html">설치 안내</a>
+    <a href="./#download">다운로드</a>
+  </nav>
+</div></header>
+<main id="main">
+<section class="hero"><div class="wrap">
+  <div class="hero-t">
+    <h1><span class="sr">한국어로 말하면 팀원은 자기 언어로 듣습니다</span><span aria-hidden="true"><span class="say">한국어</span>로 말하면<br>팀원은 <span class="hear" id="to-a">영어</span>로<br>듣습니다</span></h1>
+    <div>
+      <p class="lede">말을 멈추는 순간 17개 언어 중 고른 언어의 음성으로 바꿔서 게임 보이스챗과 디스코드에 보냅니다.</p>
+      <div class="dl" data-dl="hero"></div>
+      <p class="dl-note" data-desktop>베타 <span data-ver></span> · 무료 · 윈도우 10/11 64비트, Apple Silicon 맥</p>
+      <p class="dl-note" data-mobile hidden>PC용 앱입니다. 윈도우나 맥에서 이 주소를 열어 받아 주세요.</p>
+    </div>
+  </div>
+
+  <div class="stage" id="stage">
+    <svg viewBox="0 0 1200 290" aria-hidden="true" focusable="false">
+      <defs><linearGradient id="arch" gradientUnits="userSpaceOnUse" x1="40" y1="0" x2="1160" y2="0"><stop offset="0" stop-color="#2DD4BF"/><stop offset="1" stop-color="#3B82F6"/></linearGradient></defs>
+      <g id="bars" fill="url(#arch)"></g>
+      <path d="M40 268 Q600 -236 1160 268" fill="none" stroke="url(#arch)" stroke-width="9" stroke-linecap="round"/>
+      <path d="M14 274 H1186" stroke="url(#arch)" stroke-width="12" stroke-linecap="round"/>
+      <circle id="glow" r="30" fill="#fff" opacity="0"/><circle id="dot" r="12" fill="#fff" opacity="0"/>
+    </svg>
+    <div class="ends">
+      <div class="end in"><span>내가 한 말, 한국어</span><b id="src">미드에 한 명 보여</b></div>
+      <button class="stage-btn" id="stage-btn" type="button" hidden>움직임 멈추기</button>
+      <div class="end out"><span>팀원이 듣는 음성, <i id="to-b" style="font-style:normal">영어</i></span><b id="out" lang="en">There's one spotted in mid.</b></div>
+    </div>
+  </div>
+
+  <figure class="shot main">
+    <img src="assets/app-main.jpg" width="2200" height="1480" alt="Britok 앱 화면. 왼쪽에서 언어와 목소리를 고르고, 오른쪽에 마이크 버튼과 번역 기록이 보입니다.">
+    <figcaption>실제 앱 화면입니다. 번역 기록과 지연 숫자는 예시로 넣었습니다.</figcaption>
+  </figure>
+</div></section>
+
+<section class="sec" id="how"><div class="wrap">
+  <div class="sec-h"><h2>말이 끝나고 첫 소리까지, 약 0.8초</h2>
+  <p>문장이 끝난 게 분명하면 침묵을 다 기다리지 않고 바로 번역해서 보냅니다.</p></div>
+  <div class="time">
+    <ol class="time-bar">
+      <li style="--c:#2dd4bf"><b>말 끝 확인</b><span>약 0.2초</span></li>
+      <li style="--c:#32b9d2"><b>음성 인식</b><span>약 0.24초</span></li>
+      <li style="--c:#379de4"><b>번역</b><span>약 0.13초</span></li>
+      <li style="--c:#3b82f6"><b>음성 합성 첫 소리</b><span>약 0.2초</span></li>
+    </ol>
+    <p class="time-foot">RTX 4060, Ryzen 7 9800X3D PC에서 합성한 한국어 문장 10개를 영어로 보낸 시험의 <strong>평균 0.79초, 최대 0.90초</strong>입니다. 언어와 PC 성능에 따라 달라집니다. 실제 게임 보이스챗 시험은 아직 진행 전입니다.</p>
+  </div>
+  <table class="tbl">
+    <thead><tr><th scope="col">어디에서</th><th scope="col">어떻게 연결하나요</th></tr></thead>
+    <tbody>
+      <tr><th scope="row">디스코드</th><td>입력 장치를 <b>CABLE Output</b>으로, 입력 모드를 <b>음성 감지</b>로 바꿉니다.</td></tr>
+      <tr><th scope="row">발로란트</th><td>오디오 설정의 음성 채팅 입력 장치를 <b>CABLE Output</b>으로 바꿉니다. 팀 보이스는 게임 규칙상 말하기 키를 누르고 있어야 하고, 앱이 키를 대신 눌러 주지 않습니다.</td></tr>
+      <tr><th scope="row">러스트</th><td>Steam 음성 입력 장치를 <b>CABLE Output</b>으로 바꾸고, 게임 조작 옵션에서 <b>AUTO TRANSMIT VOICE</b>를 켭니다.</td></tr>
+    </tbody>
+  </table>
+  <p class="cap">상대에게는 번역한 음성만 나갑니다. 원래 목소리를 함께 보내는 것은 설정에서 켤 때만입니다.</p>
+</div></section>
+
+<section class="sec" id="voice"><div class="wrap">
+  <div class="sec-h"><h2>번역한 말도 내 목소리로</h2>
+  <p>문장 20개를 소리 내어 읽으면 내 목소리로 외국어를 말합니다. 녹음과 목소리 특징은 이 PC에만 저장되고, 앱에서 언제든 지울 수 있습니다.</p></div>
+  <div class="voice">
+    <div>
+      <table class="cast"><caption>녹음 없이 쓰는 캐릭터 목소리 6종</caption><tbody>
+        <tr><th scope="row">도윤</th><td>낮고 차분한 30대 남성</td></tr>
+        <tr><th scope="row">지호</th><td>나른하고 쿨한 20대 남성</td></tr>
+        <tr><th scope="row">민준</th><td>밝고 힘 있는 20대 남성</td></tr>
+        <tr><th scope="row">유나</th><td>허스키하고 시원시원한 20대 여성</td></tr>
+        <tr><th scope="row">서연</th><td>또렷하고 침착한 20대 여성</td></tr>
+        <tr><th scope="row">하나</th><td>부드럽고 상냥한 20대 여성</td></tr>
+      </tbody></table>
+      <p class="need"><b>윈도우와 NVIDIA 그래픽카드(메모리 4GB 이상, 드라이버 576 이상)가 필요합니다.</b> 음성 팩 약 1.9GB는 앱 안에서 한 번만 받습니다. 조건이 안 맞는 PC에서는 기본 목소리로 똑같이 번역해 보냅니다.</p>
+      <p class="cap">모두 AI로 만든 음성이며 실존 인물을 따라 하지 않았습니다. 내 목소리와 캐릭터 목소리는 9개 언어(영어, 중국어, 일본어, 한국어, 러시아어, 스페인어, 포르투갈어, 프랑스어, 독일어)를 말하고, 나머지 언어는 기본 목소리로 나갑니다.</p>
+    </div>
+    <figure class="shot"><img src="assets/app-voice.jpg" width="2200" height="1480" loading="lazy" alt="목소리 학습 화면. 화면에 나온 문장을 읽는 동안 녹음 중 표시와 소리 크기 막대가 보입니다."><figcaption>목소리 학습 화면. 문장마다 잘 들렸는지 바로 확인해 줍니다.</figcaption></figure>
+  </div>
+</div></section>
+
+<section class="get" id="download"><div class="wrap">
+  <div class="sec-h"><h2>다운로드</h2>
+  <p>처음 켤 때 앱이 기본 모델 약 3GB를 자동으로 받습니다. 받는 동안 진행률이 보이고, 한 번만 받으면 됩니다.</p></div>
+  <div class="mobile-get" data-mobile hidden><p class="dl-note">휴대전화에서는 설치할 수 없습니다. PC에서 받아 주세요.</p></div>
+  <div class="get-g" id="os-grid">
+    <div class="os" data-os="win"><h3>윈도우</h3><ul><li>윈도우 10 또는 11, 64비트</li><li>NVIDIA 그래픽카드가 없어도 실행됩니다. 있으면 더 빠릅니다</li><li>가상 마이크 VB-CABLE은 앱 안내에 따라 설치하고, PC를 한 번 다시 시작합니다</li></ul><div class="dl" data-dl="win"></div></div>
+    <div class="os" data-os="mac"><h3>맥</h3><ul><li>Apple Silicon(M1 이상) 맥, 시험판</li><li>기본 목소리만 쓸 수 있습니다</li><li>가상 마이크 BlackHole 2ch를 따로 설치합니다</li></ul><div class="dl" data-dl="mac"></div></div>
+  </div>
+  <p class="dl-note">베타라서 아직 코드 서명이 없습니다. 처음 실행할 때 운영체제 경고가 나오는 것이 정상이며, 넘기는 방법은 <a href="guide.html">설치 안내</a>에 순서대로 적어 두었습니다.</p>
+</div></section>
+
+<section class="sec" id="faq"><div class="wrap">
+  <h2>자주 묻는 질문</h2>
+  <div class="faq">
+    <details><summary>제 목소리가 서버로 올라가나요?</summary><div><p>아니요. 마이크 소리는 이 PC 안에서 글자로 바꾸고 저장하지 않습니다. 목소리 학습 녹음도 이 PC에만 둡니다.</p><p>다만 온라인 음성을 쓰는 언어에서는 <strong>번역된 문장</strong>이 Microsoft 음성 서비스로 전송됩니다. 이 PC의 번역 AI를 쓸 수 없을 때는 번역할 문장이 Google 번역으로 전송됩니다. 자세한 내용은 <a href="privacy.html">개인정보처리방침</a>에 있습니다.</p></div></details>
+    <details><summary>게임에서 제재를 받을 수 있나요?</summary><div><p>Britok은 게임 파일이나 메모리를 건드리지 않고 키 입력도 대신하지 않습니다. 윈도우에는 일반 마이크처럼 보입니다. 그래도 각 게임사의 공식 확인을 받은 것은 아니므로, 게임 약관은 직접 확인해 주세요.</p></div></details>
+    <details><summary>그래픽카드가 없거나 AMD여도 되나요?</summary><div><p>기본 목소리로 쓸 수 있습니다. 대신 음성 인식이 더 가벼운 모델로 바뀌어 정확도가 낮아지고 지연이 늘어날 수 있습니다.</p></div></details>
+    <details><summary>게임이 끊기면 어떻게 하나요?</summary><div><p>설정의 번역 항목에서 번역 AI를 CPU로 바꾸면 그래픽 메모리를 약 1.5GB 덜 씁니다. 번역은 약 0.7초 느려집니다.</p></div></details>
+    <details><summary>상대도 앱을 깔아야 하나요?</summary><div><p>아니요. 상대에게는 평소처럼 음성으로 들립니다. 지금 버전은 내가 하는 말만 번역하고, 상대의 말은 번역하지 않습니다.</p></div></details>
+    <details><summary>어떤 언어를 지원하나요?</summary><div><p>영어(미국·영국), 중국어(간체·번체), 일본어, 러시아어, 베트남어, 태국어, 인도네시아어, 필리핀어, 스페인어, 포르투갈어(브라질), 프랑스어, 독일어, 터키어, 아랍어, 한국어입니다.</p></div></details>
+  </div>
+</div></section>
+</main>
+<footer class="foot"><div class="wrap">
+  <nav aria-label="아래쪽 메뉴"><a href="guide.html">설치 안내</a><a href="terms.html">이용약관</a><a href="privacy.html">개인정보처리방침</a><a data-contact href="#">문의·오류 신고</a></nav>
+  <p>Britok은 Riot Games, Facepunch Studios, Discord와 제휴하거나 이들의 승인을 받은 제품이 아닙니다. 게임과 서비스 이름은 각 권리자의 상표입니다.</p>
+  <p>VB-CABLE is a donationware, all participations are welcome. <a href="https://www.vb-cable.com">www.vb-cable.com</a></p>
+</div></footer>
+<script src="config.js"></script>
+<script src="main.js"></script>
+</body>
+</html>

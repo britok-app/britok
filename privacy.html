@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>개인정보처리방침 | Britok</title>
+<meta name="description" content="Britok이 어떤 정보를 어디에서 처리하는지 설명합니다.">
+<meta name="theme-color" content="#0a0c10">
+<link rel="icon" href="assets/favicon.ico" sizes="any">
+<link rel="icon" href="assets/icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="assets/icon-512.png">
+<link rel="preload" href="assets/pretendard.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#main">본문으로 건너뛰기</a>
+<header class="top"><div class="wrap">
+  <a class="logo" href="./" aria-label="Britok 첫 화면"><img class="i" src="assets/icon.svg" alt="" width="32" height="32"><img class="w" src="assets/wordmark.svg" alt="" width="77" height="23"></a>
+  <span class="beta">BETA</span>
+  <nav class="nav" aria-label="주요 메뉴">
+    <a class="opt" href="./#how">작동 방식</a>
+    <a class="opt" href="./#voice">목소리</a>
+    <a href="guide.html">설치 안내</a>
+    <a href="./#download">다운로드</a>
+  </nav>
+</div></header>
+<main class="doc" id="main">
+<h1>개인정보처리방침</h1>
+<p class="draft">베타용 초안입니다. 아직 법률 검토를 받지 않았으며, 정식 공개 전에 바뀔 수 있습니다.</p>
+<h2>먼저, 요약</h2>
+<ul><li>마이크 소리는 이 PC 안에서 처리하고 저장하지 않습니다. 외부로 보내지 않습니다.</li><li>목소리 학습 녹음과 목소리 특징은 이 PC에만 저장합니다.</li><li>서버에 저장하는 것은 가입 정보뿐입니다.</li><li>온라인 음성이나 온라인 번역을 쓰면 <b>문장(글자)</b>이 해당 회사로 전송됩니다.</li></ul>
+
+<h2>1. 서버에 저장하는 정보</h2>
+<table class="tbl"><thead><tr><th scope="col">항목</th><th scope="col">목적과 보관</th></tr></thead><tbody>
+<tr><th scope="row">이메일, 닉네임</th><td>회원 식별과 로그인. 계정을 삭제할 때까지</td></tr>
+<tr><th scope="row">비밀번호</th><td>로그인 확인. 되돌릴 수 없는 해시로만 저장. 계정을 삭제할 때까지</td></tr>
+<tr><th scope="row">동의 기록</th><td>약관, 개인정보, 만 14세 이상, 소식 받기(선택) 동의 여부와 시각. 계정을 삭제할 때까지</td></tr>
+<tr><th scope="row">앱 버전</th><td>가입할 때 쓴 버전. 오류 확인용</td></tr>
+<tr><th scope="row">접속 기록</th><td>로그인할 때 IP 주소와 시각이 인증 서비스에 자동으로 남을 수 있습니다</td></tr>
+</tbody></table>
+<p>필수 항목에 동의하지 않을 수 있지만, 그러면 가입할 수 없습니다. 소식 받기는 선택이며 동의하지 않아도 모든 기능을 쓸 수 있습니다.</p>
+
+<h2>2. 이 PC에만 저장하는 정보</h2>
+<ul><li><b>목소리 학습 녹음과 목소리 특징</b>: 학습에 따로 동의한 경우에만 저장합니다. 설정 → 내 목소리에서 지울 수 있습니다.</li><li><b>설정과 로그인 상태</b>: 윈도우에서는 로그인 상태와 직접 넣은 API 키를 운영체제 기능으로 암호화해 둡니다.</li><li><b>오류 기록 파일</b>: 문제를 찾기 위한 기록이며 자동으로 보내지 않습니다.</li></ul>
+<p>번역하려고 듣는 마이크 소리는 처리한 뒤 버립니다.</p>
+
+<h2>3. 외부로 전송되는 경우</h2>
+<table class="tbl"><thead><tr><th scope="col">받는 곳</th><th scope="col">무엇을, 언제</th></tr></thead><tbody>
+<tr><th scope="row">Supabase</th><td>1번의 가입 정보. 계정 인증과 보관을 맡깁니다.</td></tr>
+<tr><th scope="row">Microsoft 온라인 음성</th><td><b>번역된 문장</b>. 온라인 음성을 고르거나, 기본 목소리가 온라인 음성인 언어를 쓸 때입니다. 지금은 일본어, 베트남어, 프랑스어, 영어(영국), 중국어(번체), 태국어, 필리핀어가 해당합니다. 앞의 네 언어는 '내 PC 음성'으로 바꾸면 전송되지 않습니다. 앱을 켤 때 목소리 목록을 받으려고 접속합니다.</td></tr>
+<tr><th scope="row">Google 번역</th><td><b>번역할 원래 문장</b>. 설정에서 구글 번역을 골랐을 때, 이 PC의 번역 AI가 없거나 아직 준비 중이거나 오류가 났을 때, 직접 연결한 AI 번역이 실패했을 때 자동으로 전송됩니다.</td></tr>
+<tr><th scope="row">직접 연결한 AI 번역</th><td><b>번역할 원래 문장</b>과 직접 넣은 API 키. 설정에서 API 키 방식을 골랐을 때만, 직접 정한 주소로 보냅니다.</td></tr>
+<tr><th scope="row">GitHub, Hugging Face</th><td>모델과 음성 팩을 받을 때 IP 주소 같은 접속 정보. 이 사이트도 GitHub에서 제공됩니다.</td></tr>
+</tbody></table>
+<p>문장이나 목소리를 광고에 쓰거나 판매하지 않습니다. 이 사이트는 방문 분석 도구와 광고 쿠키를 쓰지 않습니다.</p>
+
+<h2>4. 해외에서 처리되는 정보</h2><p>위 회사의 서버는 해외에 있을 수 있습니다. 가입 정보를 보관하는 국가는 서버 위치를 확정한 뒤 이곳에 적겠습니다.</p>
+
+<h2 id="rights">5. 보기, 고치기, 삭제</h2><p>본인 정보를 확인하거나 고치고, 삭제하고, 동의를 거둘 수 있습니다. 지금은 앱 안에 탈퇴 버튼이 없어 요청을 받아 처리합니다. 요청: <a data-contact="url" href="#">문의 창구</a></p>
+<p>문의 창구가 GitHub 이슈인 동안에는 글이 공개됩니다. 이메일 주소를 적지 말고 "계정 삭제 요청"이라고만 남기면 확인 방법을 안내합니다.</p>
+
+<h2>6. 만 14세 미만</h2><p>만 14세 미만의 가입은 받지 않습니다. 확인되면 계정과 정보를 삭제합니다.</p>
+<h2>7. 안전하게 지키기</h2><p>서버와의 통신은 암호화하고, 비밀번호는 원문으로 저장하지 않습니다. 목소리처럼 민감할 수 있는 정보는 처음부터 서버로 받지 않습니다.</p>
+<h2>8. 바뀔 때</h2><p>내용이 바뀌면 이 페이지에 바뀐 날짜와 내용을 적고, 중요한 변경은 미리 알립니다.</p>
+</main>
+<footer class="foot"><div class="wrap">
+  <nav aria-label="아래쪽 메뉴"><a href="guide.html">설치 안내</a><a href="terms.html">이용약관</a><a href="privacy.html">개인정보처리방침</a><a data-contact href="#">문의·오류 신고</a></nav>
+  <p>Britok은 Riot Games, Facepunch Studios, Discord와 제휴하거나 이들의 승인을 받은 제품이 아닙니다. 게임과 서비스 이름은 각 권리자의 상표입니다.</p>
+  <p>VB-CABLE is a donationware, all participations are welcome. <a href="https://www.vb-cable.com">www.vb-cable.com</a></p>
+</div></footer>
+<script src="config.js"></script>
+<script src="main.js"></script>
+</body>
+</html>
