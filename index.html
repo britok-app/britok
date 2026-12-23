@@ -5,61 +5,70 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Britok | 한국어를 영어로, 영어는 한국어로</title>
 <meta name="description" content="언어는 벽이 아닙니다. 다리입니다. 한국어로 말하면 상대 언어 음성으로 바꿔 게임 보이스챗과 디스코드에 보내고, 디스코드 친구 말은 한국어로 들려주는 PC 앱입니다.">
-<meta name="theme-color" content="#0a0c10">
+<meta name="theme-color" content="#ffffff">
 <link rel="icon" href="assets/favicon.ico" sizes="any">
 <link rel="icon" href="assets/icon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="assets/icon-512.png">
 <link rel="preload" href="assets/pretendard.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="style.css?v=4">
+<link rel="preload" href="assets/seed.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css?v=9">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Britok | 한국어를 영어로, 영어는 한국어로">
 <meta property="og:description" content="언어는 벽이 아닙니다. 다리입니다. 게임 보이스챗과 디스코드에서 쓰는 음성 번역 앱, 윈도우 베타.">
-<meta property="og:image" content="https://britok-app.github.io/britok/assets/og.jpg?v=2">
+<meta property="og:image" content="https://britok-app.github.io/britok/assets/og.jpg?v=3">
 <meta name="twitter:card" content="summary_large_image">
 </head>
 <body>
 <a class="skip" href="#main">본문으로 건너뛰기</a>
 <header class="top"><div class="wrap">
-  <a class="logo" href="./" aria-label="Britok 첫 화면"><img class="i" src="assets/icon.svg" alt="" width="32" height="32"><img class="w" src="assets/wordmark.svg" alt="" width="77" height="23"></a>
-  <span class="beta">BETA</span>
+  <a class="logo" href="./" aria-label="Britok 첫 화면"><img class="i" src="assets/icon.svg" alt="" width="30" height="30"><img class="w" src="assets/wordmark_dark.svg" alt="" width="73" height="22"></a>
+  <span class="beta">베타</span>
   <nav class="nav" aria-label="주요 메뉴">
     <a class="opt" href="./#how">작동 방식</a>
     <a class="opt" href="./#voice">목소리</a>
     <a href="guide.html">설치 안내</a>
-    <a href="./#download">다운로드</a>
+    <a class="go" href="./#download">다운로드</a>
   </nav>
 </div></header>
 <main id="main">
-<section class="hero"><div class="wrap">
-  <div class="hero-t">
-    <h1><span class="sr">한국어를 영어로, 영어는 한국어로</span><span aria-hidden="true"><span class="ln"><span class="say">한국어</span>를 <span class="hear" data-to>영어</span>로,</span><span class="ln"><span class="hear" data-to>영어</span>는 <span class="say">한국어</span>로</span></span></h1>
-    <div>
-      <p class="motto">언어는 벽이 아닙니다. 다리입니다.</p>
-      <p class="lede">한국어로 말하고 멈추면 17개 언어 중 고른 언어의 음성으로 바꿔 게임 보이스챗과 디스코드에 보냅니다. 디스코드에서 들리는 친구 말은 한국어로 읽어 줍니다(윈도우, 시험 기능).</p>
+<section class="hero" id="stage">
+  <div class="wrap">
+    <h1><span class="sr">한국어를 영어로, 영어는 한국어로</span><span class="hl" aria-hidden="true"><span class="w">한국어를</span> <span class="w"><span data-to>영어</span>로,</span></span><span class="hl r" aria-hidden="true"><span class="w"><span data-to>영어</span>는</span> <span class="w">한국어로</span></span></h1>
+    <svg class="bridge" id="bridge" viewBox="0 0 1180 250" preserveAspectRatio="none" aria-hidden="true" focusable="false"><path class="arch" d="M5 250 Q590 -238 1175 250" stroke-width="10"/></svg>
+  </div>
+  <div class="deck"></div>
+  <div class="wrap strip">
+    <div class="end in"><span id="src-l">내가 한 말, 한국어</span><b id="src">미드에 한 명 보여</b></div>
+    <div class="end out"><span id="out-l">팀원이 듣는 음성, 영어</span><b id="out" lang="en">One mid.</b></div>
+    <div class="stage-ctl">
+      <button class="stage-btn" id="sound-btn" type="button" aria-pressed="false" hidden>소리로 듣기</button>
+      <button class="stage-btn ghost" id="stage-btn" type="button" hidden>움직임 멈추기</button>
+      <span class="stage-note" id="stage-note" role="status"></span>
+    </div>
+    <div class="stage-get">
+      <div class="dl" data-dl="top"></div>
+      <p class="stage-note" id="get-note" data-desktop>무료 베타 <span data-ver></span> · 윈도우 10/11 64비트</p>
+      <p class="stage-note" data-mobile hidden>PC용 앱입니다. PC에서 이 주소를 열어 받아 주세요.</p>
+    </div>
+  </div>
+</section>
+
+<section class="lead"><div class="wrap">
+  <p class="motto">언어는 벽이 아닙니다.<br>다리입니다.</p>
+  <div class="lead-r">
+    <p class="lede">한국어로 말하고 멈추면 17개 언어 중 고른 언어의 음성으로 바꿔 게임 보이스챗과 디스코드에 보냅니다. 디스코드에서 들리는 친구 말은 한국어로 읽어 줍니다(윈도우, 시험 기능).</p>
+    <div class="lead-get">
       <div class="dl" data-dl="hero"></div>
       <p class="dl-note" data-desktop>베타 <span data-ver></span> · 무료 · 윈도우 10/11 64비트. 맥은 준비 중입니다</p>
       <p class="dl-note" data-mobile hidden>PC용 앱입니다. 윈도우나 맥에서 이 주소를 열어 받아 주세요.</p>
     </div>
   </div>
+</div></section>
 
-  <div class="stage" id="stage"><em class="soon stage-soon" id="back-tag" hidden>디스코드 친구 말, 시험 기능</em>
-    <svg viewBox="0 0 1200 290" aria-hidden="true" focusable="false">
-      <defs><linearGradient id="arch" gradientUnits="userSpaceOnUse" x1="40" y1="0" x2="1160" y2="0"><stop offset="0" stop-color="#2DD4BF"/><stop offset="1" stop-color="#3B82F6"/></linearGradient></defs>
-      <g id="bars" fill="url(#arch)"></g>
-      <path d="M40 268 Q600 -236 1160 268" fill="none" stroke="url(#arch)" stroke-width="9" stroke-linecap="round"/>
-      <path d="M14 274 H1186" stroke="url(#arch)" stroke-width="12" stroke-linecap="round"/>
-      <circle id="glow" r="30" fill="#fff" opacity="0"/><circle id="dot" r="12" fill="#fff" opacity="0"/>
-    </svg>
-    <div class="ends">
-      <div class="end in"><span id="src-l">내가 한 말, 한국어</span><b id="src">미드에 한 명 보여</b></div>
-      <button class="stage-btn" id="stage-btn" type="button" hidden>움직임 멈추기</button>
-      <div class="end out"><span id="out-l">팀원이 듣는 음성, 영어</span><b id="out" lang="en">One mid.</b></div>
-    </div>
-  </div>
-
+<section class="look"><div class="wrap">
   <figure class="shot main">
-    <img src="assets/app-main.jpg" width="2200" height="1480" alt="Britok 앱 화면. 왼쪽에서 언어와 목소리를 고르고, 오른쪽에 마이크 버튼과 번역 기록이 보입니다.">
-    <figcaption>실제 앱 화면입니다. 번역 기록과 지연 숫자는 예시로 넣었습니다.</figcaption>
+    <img src="assets/app-main.jpg?v=9" width="2168" height="1402" alt="Britok 앱 화면. 위쪽 왼편 민트색 면에 내가 말하는 언어 한국어, 오른편 파란색 면에 상대가 듣는 언어 영어가 있고, 가운데 다리 그림 위에 마이크 버튼이 있습니다. 아래에는 나와 친구의 번역 기록, 그리고 목소리, 말하는 방식, 게임, 친구 말 번역 설정이 보입니다.">
+    <figcaption>실제 앱 화면입니다. 번역 기록은 예시로 넣었습니다.</figcaption>
   </figure>
 </div></section>
 
@@ -67,8 +76,8 @@
   <div class="sec-h"><h2>가는 말, 오는 말</h2>
   <p>다리는 양쪽에서 건널 수 있어야 합니다. 내 말은 게임과 디스코드로 나가고, 디스코드 친구 말은 한국어로 돌아옵니다.</p></div>
   <div class="lanes">
-    <div class="lane go"><h3>내 말 → 팀원</h3><p>한국어로 말하고 멈추면 팀원에게 영어, 중국어, 일본어 등 고른 언어의 음성으로 들립니다.</p><b>지금 베타에서 사용</b></div>
-    <div class="lane back"><h3>친구 말 → 나</h3><p>디스코드에서 친구가 자기 언어로 말하면 내 헤드셋에 한국어 음성으로 읽어 줍니다. 게임 안 보이스챗으로 들어오는 말은 아직 번역하지 못합니다.</p><b>시험 기능, 윈도우에서 디스코드만</b></div>
+    <div class="lane go"><h3>내 말이 팀원에게</h3><p>한국어로 말하고 멈추면 팀원에게 영어, 중국어, 일본어 등 고른 언어의 음성으로 들립니다.</p><b>지금 베타에서 사용</b></div>
+    <div class="lane back"><h3>친구 말이 나에게</h3><p>디스코드에서 친구가 자기 언어로 말하면 내 헤드셋에 한국어 음성으로 읽어 줍니다. 게임 안 보이스챗으로 들어오는 말은 아직 번역하지 못합니다.</p><b>시험 기능, 윈도우에서 디스코드만</b></div>
   </div>
 </div></section>
 
@@ -77,10 +86,10 @@
   <p>문장이 끝난 게 분명하면 침묵을 다 기다리지 않고 바로 번역해서 보냅니다.</p></div>
   <div class="time">
     <ol class="time-bar">
-      <li style="--c:#2dd4bf"><b>말 끝 확인</b><span>약 0.2초</span></li>
-      <li style="--c:#32b9d2"><b>음성 인식</b><span>약 0.24초</span></li>
-      <li style="--c:#379de4"><b>번역</b><span>약 0.13초</span></li>
-      <li style="--c:#3b82f6"><b>음성 합성 첫 소리</b><span>약 0.2초</span></li>
+      <li><b>말 끝 확인</b><span>약 0.2초</span></li>
+      <li><b>음성 인식</b><span>약 0.24초</span></li>
+      <li><b>번역</b><span>약 0.13초</span></li>
+      <li><b>음성 합성 첫 소리</b><span>약 0.2초</span></li>
     </ol>
     <p class="time-foot">RTX 4060, Ryzen 7 9800X3D PC에서 합성한 한국어 문장 10개를 영어로 보낸 시험의 <strong>평균 0.79초, 최대 0.90초</strong>입니다. 언어와 PC 성능에 따라 달라집니다. 실제 게임 보이스챗 시험은 아직 진행 전입니다.</p>
   </div>
@@ -99,19 +108,29 @@
   <div class="sec-h"><h2>번역한 말도 내 목소리로</h2>
   <p>문장 20개를 소리 내어 읽으면 내 목소리로 외국어를 말합니다. 녹음과 목소리 특징은 이 PC에만 저장되고, 앱에서 언제든 지울 수 있습니다.</p></div>
   <div class="voice">
-    <div>
-      <table class="cast"><caption>녹음 없이 쓰는 캐릭터 목소리 6종</caption><tbody>
-        <tr><th scope="row">도윤</th><td>낮고 차분한 30대 남성</td></tr>
-        <tr><th scope="row">지호</th><td>나른하고 쿨한 20대 남성</td></tr>
-        <tr><th scope="row">민준</th><td>밝고 힘 있는 20대 남성</td></tr>
-        <tr><th scope="row">유나</th><td>허스키하고 시원시원한 20대 여성</td></tr>
-        <tr><th scope="row">서연</th><td>또렷하고 침착한 20대 여성</td></tr>
-        <tr><th scope="row">하나</th><td>부드럽고 상냥한 20대 여성</td></tr>
-      </tbody></table>
-      <p class="need"><b>윈도우와 NVIDIA 그래픽카드(메모리 4GB 이상, 드라이버 576 이상)가 필요합니다.</b> 음성 팩 약 1.9GB는 앱 안에서 한 번만 받습니다. 조건이 안 맞는 PC에서는 기본 목소리로 똑같이 번역해 보냅니다.</p>
-      <p class="cap">모두 AI로 만든 음성이며 실존 인물을 따라 하지 않았습니다. 내 목소리와 캐릭터 목소리는 9개 언어(영어, 중국어, 일본어, 한국어, 러시아어, 스페인어, 포르투갈어, 프랑스어, 독일어)를 말하고, 나머지 언어는 기본 목소리로 나갑니다.</p>
+    <div class="voice-a">
+      <h3 class="cast-h">녹음 없이 쓰는 캐릭터 목소리 6종</h3>
+      <div id="cast-ui" hidden>
+        <div class="seg" id="cast-lang" role="group" aria-label="들어 볼 언어"></div>
+        <p class="cast-say"><span id="cast-say-l"></span><b id="cast-say"></b></p>
+      </div>
+      <ul class="cast" id="cast">
+        <li data-voice="doyun"><b>도윤</b><span class="d">낮고 차분한 30대 남성</span></li>
+        <li data-voice="jiho"><b>지호</b><span class="d">나른하고 쿨한 20대 남성</span></li>
+        <li data-voice="minjun"><b>민준</b><span class="d">밝고 힘 있는 20대 남성</span></li>
+        <li data-voice="yuna"><b>유나</b><span class="d">허스키하고 시원시원한 20대 여성</span></li>
+        <li data-voice="seoyeon"><b>서연</b><span class="d">또렷하고 침착한 20대 여성</span></li>
+        <li data-voice="hana"><b>하나</b><span class="d">부드럽고 상냥한 20대 여성</span></li>
+      </ul>
+      <p class="cap">모두 AI로 만든 음성이며 실존 인물을 따라 하지 않았습니다. 들어 보는 음성은 앱이 번역하고 만든 것 가운데 고른 예시라서, 문장에 따라 다르게 들릴 수 있습니다.</p>
     </div>
-    <figure class="shot"><img src="assets/app-voice.jpg" width="2200" height="1480" loading="lazy" alt="목소리 학습 화면. 화면에 나온 문장을 읽는 동안 녹음 중 표시와 소리 크기 막대가 보입니다."><figcaption>목소리 학습 화면. 문장마다 잘 들렸는지 바로 확인해 줍니다.</figcaption></figure>
+    <div class="voice-b">
+      <figure class="shot"><img src="assets/app-voice.jpg?v=8" width="2168" height="1402" loading="lazy" alt="목소리 학습 화면. 스무 문장 가운데 세 번째 문장을 읽는 중이고, 듣고 있어요 표시와 소리 크기 막대가 보입니다."><figcaption>목소리 학습 화면입니다. 문장마다 잘 들렸는지 바로 확인해 줍니다. 그림 속 소리 막대는 예시입니다.</figcaption></figure>
+      <div class="voice-n">
+        <p class="need"><b>윈도우와 NVIDIA 그래픽카드(메모리 4GB 이상, 드라이버 576 이상)가 필요합니다.</b> 음성 팩 약 1.9GB는 앱 안에서 한 번만 받습니다. 조건이 안 맞는 PC에서는 기본 목소리로 똑같이 번역해 보냅니다.</p>
+        <p class="cap">내 목소리와 캐릭터 목소리는 9개 언어(영어, 중국어, 일본어, 한국어, 러시아어, 스페인어, 포르투갈어, 프랑스어, 독일어)를 말하고, 나머지 언어는 기본 목소리로 나갑니다.</p>
+      </div>
+    </div>
   </div>
 </div></section>
 
@@ -144,7 +163,7 @@
   <p>Britok은 Riot Games, Facepunch Studios, Discord와 제휴하거나 이들의 승인을 받은 제품이 아닙니다. 게임과 서비스 이름은 각 권리자의 상표입니다.</p>
   <p>VB-CABLE is a donationware, all participations are welcome. <a href="https://www.vb-cable.com">www.vb-cable.com</a></p>
 </div></footer>
-<script src="config.js?v=4"></script>
-<script src="main.js?v=4"></script>
+<script src="config.js?v=9"></script>
+<script src="main.js?v=9"></script>
 </body>
 </html>
