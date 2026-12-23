@@ -11,7 +11,7 @@
 <link rel="apple-touch-icon" href="assets/icon-512.png">
 <link rel="preload" href="assets/pretendard.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="assets/seed.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="style.css?v=10">
+<link rel="stylesheet" href="style.css?v=11">
 </head>
 <body>
 <a class="skip" href="#main">본문으로 건너뛰기</a>
@@ -38,7 +38,7 @@
   <li><b>가입하고 필요한 파일 받기</b><p>처음 켜면 회원가입 뒤에 파일 받기 화면이 나옵니다. <span class="k">받기</span>를 누르면 음성 인식·번역 파일 약 3.7GB(NVIDIA 그래픽카드가 없으면 약 2GB)를 받습니다. 중간에 끊겨도 앱을 다시 켜면 이어서 받습니다.</p></li>
   <li><b>가상 마이크 설치하고 다시 시작하기</b><p>앱 위쪽 안내에서 <span class="k">설치하기</span>를 누르고, 열린 창에서 <span class="k">Install Driver</span>를 누릅니다. 끝나면 <b>PC를 다시 시작</b>해야 합니다.</p><p>다시 시작한 뒤 윈도우 소리 설정에서 기본 스피커와 마이크가 원래 쓰던 헤드셋인지 확인하세요.</p><p>가상 마이크는 VB-Audio의 VB-CABLE입니다. VB-CABLE is a donationware, all participations are welcome. <a href="https://www.vb-cable.com">www.vb-cable.com</a></p></li>
   <li><b>마이크 버튼 누르고 말하기</b><p>오른쪽 위가 "가상 마이크 연결됨"으로 바뀌면 큰 마이크 버튼을 누르고 말해 보세요. 이제 <a href="#connect">게임에 연결</a>하면 됩니다.</p></li>
-  <li><b>내 목소리 학습하기 (선택)</b><p>NVIDIA 그래픽카드(메모리 4GB 이상)가 있으면 문장 20개를 읽어 내 목소리를 학습할 수 있습니다. 음성 팩 약 1.9GB는 녹음하는 동안 앱이 알아서 받습니다.</p></li>
+  <li><b>내 목소리 학습하기 (선택)</b><p>NVIDIA 그래픽카드(메모리 4GB 이상)가 있으면 문장 20개를 읽어 내 목소리를 학습할 수 있습니다. 음성 팩 약 1.9GB는 녹음하는 동안 앱이 알아서 받습니다. 0.3.6부터 ‘내 목소리로 말하기’는 설정 → 인식 품질의 ‘목소리 보내기’를 켜 둔 동안에 쓸 수 있습니다.</p></li>
 </ol>
 
 <h2 id="mac">맥</h2>
@@ -65,9 +65,10 @@
 <tr><th scope="row">상대가 못 들어요</th><td>앱에 "가상 마이크 연결됨"이 보이는지, 게임 입력 장치가 CABLE Output인지 확인하세요.</td></tr>
 <tr><th scope="row">번역 음성이 반복돼요</th><td>앱의 '내 마이크'가 CABLE Output으로 되어 있습니다. 실제 헤드셋으로 바꾸세요.</td></tr>
 <tr><th scope="row">게임 소리가 안 나요</th><td>윈도우 기본 출력이 CABLE Input으로 바뀐 상태입니다. 소리 설정에서 헤드셋으로 되돌리세요.</td></tr>
-<tr><th scope="row">제 말을 잘못 알아들어요</th><td>기록에 나온 말을 ‘이 발음이 아니에요’로 고치거나, 기록 위의 ‘발음 가르치기’에서 자주 하는 말을 읽어 주세요. 누구나 쓸 수 있고, 목소리 제공에 동의한 경우에만 녹음을 보냅니다.</td></tr>
+<tr><th scope="row">제 말을 잘못 알아들어요</th><td>기록에 나온 말을 ‘이 발음이 아니에요’로 고치거나, 기록 위의 ‘발음 가르치기’에서 자주 하는 말을 읽어 주세요. 누구나 쓸 수 있습니다. 함께 배우기가 켜져 있으면 고친 글자만 보내고, 목소리 보내기에 동의한 경우에만 녹음도 보냅니다. 둘 다 설정 → 인식 품질에서 끌 수 있습니다.</td></tr>
 <tr><th scope="row">말이 중간에 잘려요</th><td>설정 → 속도에서 '말 끝 판단'을 0.6~0.8초로 늘리세요.</td></tr>
 <tr><th scope="row">게임이 끊겨요</th><td>설정 → 번역에서 번역 AI를 CPU로 바꾸고, 내 목소리 대신 기본 목소리를 쓰세요.</td></tr>
+<tr><th scope="row">‘내 목소리로 말하기’가 잠겨 있어요</th><td>0.3.6부터 목소리 보내기를 켜 둔 동안에만 쓸 수 있습니다. 설정 → 인식 품질에서 목소리 보내기를 켜면 바로 다시 쓸 수 있고, 학습해 둔 목소리는 그대로 남아 있습니다. 켜지 않아도 기본 목소리와 캐릭터 목소리로 똑같이 번역해 보냅니다.</td></tr>
 <tr><th scope="row">새 버전이 나왔는지 알고 싶어요</th><td>새 버전이 나오면 앱 위쪽에 ‘새 버전 받기’가 뜹니다(0.3.5부터). 누르면 이 사이트가 열리고, 설치 파일을 받아 그대로 다시 설치하면 됩니다. 다시 설치해도 설정과 계정은 지워지지 않습니다.</td></tr>
 </tbody></table>
 <p>그래도 안 되면 <a data-contact href="#">문의·오류 신고</a>에 남겨 주세요. 누구나 볼 수 있는 곳이니 이메일이나 비밀번호는 적지 마세요.</p>
@@ -77,7 +78,7 @@
   <p>Britok은 Riot Games, Facepunch Studios, Discord와 제휴하거나 이들의 승인을 받은 제품이 아닙니다. 게임과 서비스 이름은 각 권리자의 상표입니다.</p>
   <p>VB-CABLE is a donationware, all participations are welcome. <a href="https://www.vb-cable.com">www.vb-cable.com</a></p>
 </div></footer>
-<script src="config.js?v=10"></script>
-<script src="main.js?v=10"></script>
+<script src="config.js?v=11"></script>
+<script src="main.js?v=11"></script>
 </body>
 </html>
