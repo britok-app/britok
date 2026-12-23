@@ -1,0 +1,218 @@
+{
+ "s1-ko": {
+  "text": "미드에 한 명 보여",
+  "lang": "ko",
+  "voice": "민준",
+  "seconds": 1.29
+ },
+ "s1-out": {
+  "text": "One mid.",
+  "lang": "en",
+  "voice": "민준",
+  "seconds": 0.87
+ },
+ "s1-back": {
+  "text": "Got it. I'll smoke mid.",
+  "lang": "en",
+  "voice": "지호",
+  "seconds": 1.39
+ },
+ "s2-ko": {
+  "text": "오퍼 있으니까 미드 조심해",
+  "lang": "ko",
+  "voice": "도윤",
+  "seconds": 1.9
+ },
+ "s2-out": {
+  "text": "有大狙，中路要小心。",
+  "lang": "zh",
+  "voice": "도윤",
+  "seconds": 2.45
+ },
+ "s2-back": {
+  "text": "收到，我们走B吧。",
+  "lang": "zh",
+  "voice": "유나",
+  "seconds": 1.93
+ },
+ "s3-ko": {
+  "text": "나 체력 10 남았어. 힐 좀 줘",
+  "lang": "ko",
+  "voice": "서연",
+  "seconds": 2.53
+ },
+ "s3-out": {
+  "text": "HPは10残ってるよ。ヒールちょうだい。",
+  "lang": "ja",
+  "voice": "서연",
+  "seconds": 3.17
+ },
+ "s3-back": {
+  "text": "了解、今行く。",
+  "lang": "ja",
+  "voice": "하나",
+  "seconds": 1.52
+ },
+ "s1-backko": {
+  "text": "알겠어. 내가 미드에 연막 칠게.",
+  "lang": "ko",
+  "voice": "앱 기본 한국어 목소리 (남성)",
+  "seconds": 2.23
+ },
+ "s2-backko": {
+  "text": "알겠어. B로 가자!",
+  "lang": "ko",
+  "voice": "앱 기본 한국어 목소리 (여성)",
+  "seconds": 1.51
+ },
+ "s3-backko": {
+  "text": "알겠어, 지금 갈게.",
+  "lang": "ko",
+  "voice": "앱 기본 한국어 목소리 (여성)",
+  "seconds": 1.21
+ },
+ "minjun-ko": {
+  "text": "여기 아무도 없어. A로 가자",
+  "lang": "ko",
+  "voice": "민준",
+  "seconds": 2.45
+ },
+ "minjun-en": {
+  "text": "There's no one here. Let's go to A.",
+  "lang": "en",
+  "voice": "민준",
+  "seconds": 2.37
+ },
+ "minjun-ja": {
+  "text": "ここには誰もいないよ。Aに行こう。",
+  "lang": "ja",
+  "voice": "민준",
+  "seconds": 2.81
+ },
+ "minjun-zh": {
+  "text": "这里没人。我们去A吧",
+  "lang": "zh",
+  "voice": "민준",
+  "seconds": 2.1
+ },
+ "doyun-ko": {
+  "text": "여기 아무도 없어. A로 가자",
+  "lang": "ko",
+  "voice": "도윤",
+  "seconds": 2.95
+ },
+ "doyun-en": {
+  "text": "There's no one here. Let's go to A.",
+  "lang": "en",
+  "voice": "도윤",
+  "seconds": 2.51
+ },
+ "doyun-ja": {
+  "text": "ここには誰もいないよ。Aに行こう。",
+  "lang": "ja",
+  "voice": "도윤",
+  "seconds": 3.11
+ },
+ "doyun-zh": {
+  "text": "这里没人。我们去A吧",
+  "lang": "zh",
+  "voice": "도윤",
+  "seconds": 1.8
+ },
+ "jiho-ko": {
+  "text": "여기 아무도 없어. A로 가자",
+  "lang": "ko",
+  "voice": "지호",
+  "seconds": 2.58
+ },
+ "jiho-en": {
+  "text": "There's no one here. Let's go to A.",
+  "lang": "en",
+  "voice": "지호",
+  "seconds": 2.28
+ },
+ "jiho-ja": {
+  "text": "ここには誰もいないよ。Aに行こう。",
+  "lang": "ja",
+  "voice": "지호",
+  "seconds": 3.13
+ },
+ "jiho-zh": {
+  "text": "这里没人。我们去A吧",
+  "lang": "zh",
+  "voice": "지호",
+  "seconds": 1.97
+ },
+ "seoyeon-ko": {
+  "text": "여기 아무도 없어. A로 가자",
+  "lang": "ko",
+  "voice": "서연",
+  "seconds": 3.17
+ },
+ "seoyeon-en": {
+  "text": "There's no one here. Let's go to A.",
+  "lang": "en",
+  "voice": "서연",
+  "seconds": 2.39
+ },
+ "seoyeon-ja": {
+  "text": "ここには誰もいないよ。Aに行こう。",
+  "lang": "ja",
+  "voice": "서연",
+  "seconds": 3.18
+ },
+ "seoyeon-zh": {
+  "text": "这里没人。我们去A吧",
+  "lang": "zh",
+  "voice": "서연",
+  "seconds": 2.05
+ },
+ "yuna-ko": {
+  "text": "여기 아무도 없어. A로 가자",
+  "lang": "ko",
+  "voice": "유나",
+  "seconds": 2.44
+ },
+ "yuna-en": {
+  "text": "There's no one here. Let's go to A.",
+  "lang": "en",
+  "voice": "유나",
+  "seconds": 2.49
+ },
+ "yuna-ja": {
+  "text": "ここには誰もいないよ。Aに行こう。",
+  "lang": "ja",
+  "voice": "유나",
+  "seconds": 3.11
+ },
+ "yuna-zh": {
+  "text": "这里没人。我们去A吧",
+  "lang": "zh",
+  "voice": "유나",
+  "seconds": 1.92
+ },
+ "hana-ko": {
+  "text": "여기 아무도 없어. A로 가자",
+  "lang": "ko",
+  "voice": "하나",
+  "seconds": 3.1
+ },
+ "hana-en": {
+  "text": "There's no one here. Let's go to A.",
+  "lang": "en",
+  "voice": "하나",
+  "seconds": 2.3
+ },
+ "hana-ja": {
+  "text": "ここには誰もいないよ。Aに行こう。",
+  "lang": "ja",
+  "voice": "하나",
+  "seconds": 3.02
+ },
+ "hana-zh": {
+  "text": "这里没人。我们去A吧",
+  "lang": "zh",
+  "voice": "하나",
+  "seconds": 2.3
+ }
+}
