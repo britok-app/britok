@@ -3,18 +3,18 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Britok | 언어가 다른 팀원과 말로 잇는 다리</title>
-<meta name="description" content="한국어로 말하고 멈추면 상대 언어 음성으로 바꿔 게임 보이스챗과 디스코드에 보내는 PC 앱입니다.">
+<title>Britok | 한국어를 영어로, 영어는 한국어로</title>
+<meta name="description" content="언어는 벽이 아닙니다. 다리입니다. 한국어로 말하면 상대 언어 음성으로 바꿔 게임 보이스챗과 디스코드에 보내고, 디스코드 친구 말은 한국어로 들려주는 PC 앱입니다.">
 <meta name="theme-color" content="#0a0c10">
 <link rel="icon" href="assets/favicon.ico" sizes="any">
 <link rel="icon" href="assets/icon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="assets/icon-512.png">
 <link rel="preload" href="assets/pretendard.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="style.css?v=3">
+<link rel="stylesheet" href="style.css?v=4">
 <meta property="og:type" content="website">
-<meta property="og:title" content="Britok | 언어가 다른 팀원과 말로 잇는 다리">
-<meta property="og:description" content="말을 멈추는 순간 번역해서 게임 보이스챗으로 보냅니다. 윈도우 베타.">
-<meta property="og:image" content="https://britok-app.github.io/britok/assets/og.jpg">
+<meta property="og:title" content="Britok | 한국어를 영어로, 영어는 한국어로">
+<meta property="og:description" content="언어는 벽이 아닙니다. 다리입니다. 게임 보이스챗과 디스코드에서 쓰는 음성 번역 앱, 윈도우 베타.">
+<meta property="og:image" content="https://britok-app.github.io/britok/assets/og.jpg?v=2">
 <meta name="twitter:card" content="summary_large_image">
 </head>
 <body>
@@ -32,16 +32,17 @@
 <main id="main">
 <section class="hero"><div class="wrap">
   <div class="hero-t">
-    <h1><span class="sr">내 말은 팀원의 언어로, 팀원 말은 한국어로. 팀원 말 번역은 개발 중입니다</span><span aria-hidden="true"><span class="ln">내 말은 <span class="hear" id="to-a">영어</span>로</span><span class="ln">팀원 말은 <span class="say">한국어</span>로 <em class="soon">개발 중</em></span></span></h1>
+    <h1><span class="sr">한국어를 영어로, 영어는 한국어로</span><span aria-hidden="true"><span class="ln"><span class="say">한국어</span>를 <span class="hear" data-to>영어</span>로,</span><span class="ln"><span class="hear" data-to>영어</span>는 <span class="say">한국어</span>로</span></span></h1>
     <div>
-      <p class="lede">Britok은 언어가 다른 팀원 사이에 다리를 놓습니다. 지금 베타는 내 말을 17개 언어 음성으로 바꿔 게임 보이스챗과 디스코드에 보냅니다. 팀원 말을 한국어로 들려주는 기능은 만들고 있습니다.</p>
+      <p class="motto">언어는 벽이 아닙니다. 다리입니다.</p>
+      <p class="lede">한국어로 말하고 멈추면 17개 언어 중 고른 언어의 음성으로 바꿔 게임 보이스챗과 디스코드에 보냅니다. 디스코드에서 들리는 친구 말은 한국어로 읽어 줍니다(윈도우, 시험 기능).</p>
       <div class="dl" data-dl="hero"></div>
-      <p class="dl-note" data-desktop>베타 <span data-ver></span> · 무료 · 윈도우 10/11 64비트, Apple Silicon 맥</p>
+      <p class="dl-note" data-desktop>베타 <span data-ver></span> · 무료 · 윈도우 10/11 64비트. 맥은 준비 중입니다</p>
       <p class="dl-note" data-mobile hidden>PC용 앱입니다. 윈도우나 맥에서 이 주소를 열어 받아 주세요.</p>
     </div>
   </div>
 
-  <div class="stage" id="stage"><em class="soon stage-soon" id="back-tag" hidden>개발 중인 기능 예시</em>
+  <div class="stage" id="stage"><em class="soon stage-soon" id="back-tag" hidden>디스코드 친구 말, 시험 기능</em>
     <svg viewBox="0 0 1200 290" aria-hidden="true" focusable="false">
       <defs><linearGradient id="arch" gradientUnits="userSpaceOnUse" x1="40" y1="0" x2="1160" y2="0"><stop offset="0" stop-color="#2DD4BF"/><stop offset="1" stop-color="#3B82F6"/></linearGradient></defs>
       <g id="bars" fill="url(#arch)"></g>
@@ -52,7 +53,7 @@
     <div class="ends">
       <div class="end in"><span id="src-l">내가 한 말, 한국어</span><b id="src">미드에 한 명 보여</b></div>
       <button class="stage-btn" id="stage-btn" type="button" hidden>움직임 멈추기</button>
-      <div class="end out"><span id="out-l">팀원이 듣는 음성, 영어</span><b id="out" lang="en">There's one spotted in mid.</b></div>
+      <div class="end out"><span id="out-l">팀원이 듣는 음성, 영어</span><b id="out" lang="en">One mid.</b></div>
     </div>
   </div>
 
@@ -64,10 +65,10 @@
 
 <section class="sec" id="both"><div class="wrap">
   <div class="sec-h"><h2>가는 말, 오는 말</h2>
-  <p>다리는 양쪽에서 건너야 합니다. 가는 쪽을 먼저 열었고, 오는 쪽을 놓고 있습니다.</p></div>
+  <p>다리는 양쪽에서 건널 수 있어야 합니다. 내 말은 게임과 디스코드로 나가고, 디스코드 친구 말은 한국어로 돌아옵니다.</p></div>
   <div class="lanes">
     <div class="lane go"><h3>내 말 → 팀원</h3><p>한국어로 말하고 멈추면 팀원에게 영어, 중국어, 일본어 등 고른 언어의 음성으로 들립니다.</p><b>지금 베타에서 사용</b></div>
-    <div class="lane back"><h3>팀원 말 → 나</h3><p>팀원이 자기 언어로 말하면 내 헤드셋에 한국어 음성으로 들려줍니다.</p><b>개발 중, 출시일 미정</b></div>
+    <div class="lane back"><h3>친구 말 → 나</h3><p>디스코드에서 친구가 자기 언어로 말하면 내 헤드셋에 한국어 음성으로 읽어 줍니다. 게임 안 보이스챗으로 들어오는 말은 아직 번역하지 못합니다.</p><b>시험 기능, 윈도우에서 디스코드만</b></div>
   </div>
 </div></section>
 
@@ -116,7 +117,7 @@
 
 <section class="get" id="download"><div class="wrap">
   <div class="sec-h"><h2>다운로드</h2>
-  <p>설치 파일은 222MB입니다. 처음 켜면 앱 안에서 필요한 파일 약 3.7GB(NVIDIA 그래픽카드가 없으면 약 2GB)를 한 번만 더 받습니다.</p></div>
+  <p>설치 파일은 <span data-size="win">223MB</span>입니다. 처음 켜면 앱 안에서 필요한 파일 약 3.7GB(NVIDIA 그래픽카드가 없으면 약 2GB)를 한 번만 더 받습니다.</p></div>
   <div class="mobile-get" data-mobile hidden><p class="dl-note">휴대전화에서는 설치할 수 없습니다. PC에서 받아 주세요.</p></div>
   <div class="get-g" id="os-grid">
     <div class="os" data-os="win"><h3>윈도우</h3><ul><li>윈도우 10 또는 11, 64비트</li><li>NVIDIA 그래픽카드가 없어도 실행됩니다. 있으면 더 빠릅니다</li><li>가상 마이크 VB-CABLE은 앱 안내에 따라 설치하고, PC를 한 번 다시 시작합니다</li></ul><div class="dl" data-dl="win"></div></div>
@@ -128,12 +129,12 @@
 <section class="sec" id="faq"><div class="wrap">
   <h2>자주 묻는 질문</h2>
   <div class="faq">
-    <details><summary>제 목소리가 서버로 올라가나요?</summary><div><p>아니요. 마이크 소리는 이 PC 안에서 글자로 바꾸고 저장하지 않습니다. 목소리 학습 녹음도 이 PC에만 둡니다.</p><p>다만 온라인 음성을 쓰는 언어에서는 <strong>번역된 문장</strong>이 Microsoft 음성 서비스로 전송됩니다. 이 PC의 번역 AI를 쓸 수 없을 때는 번역할 문장이 Google 번역으로 전송됩니다. 자세한 내용은 <a href="privacy.html">개인정보처리방침</a>에 있습니다.</p></div></details>
+    <details><summary>제 목소리가 서버로 올라가나요?</summary><div><p>기본은 아니요입니다. 마이크 소리는 이 PC 안에서 글자로 바꾸고 버립니다. 목소리 학습 녹음도 이 PC에만 둡니다. 음성 인식 개선에 목소리를 제공하겠다고 따로 동의한 경우에만, 직접 고친 말의 녹음을 보냅니다. 제공하지 않으면 잘못 알아들은 말을 고치는 기능만 잠기고, 번역은 그대로 쓸 수 있습니다. 친구 목소리는 모으지 않습니다.</p><p>다만 온라인 음성을 쓰는 언어에서는 <strong>번역된 문장</strong>이 Microsoft 음성 서비스로 전송됩니다. 이 PC의 번역 AI를 쓸 수 없을 때는 번역할 문장이 Google 번역으로 전송됩니다. 자세한 내용은 <a href="privacy.html">개인정보처리방침</a>에 있습니다.</p></div></details>
     <details><summary>게임에서 제재를 받을 수 있나요?</summary><div><p>Britok은 게임 파일이나 메모리를 건드리지 않고 키 입력도 대신하지 않습니다. 윈도우에는 일반 마이크처럼 보입니다. 그래도 각 게임사의 공식 확인을 받은 것은 아니므로, 게임 약관은 직접 확인해 주세요.</p></div></details>
     <details><summary>그래픽카드가 없거나 AMD여도 되나요?</summary><div><p>기본 목소리로 쓸 수 있습니다. 대신 음성 인식이 더 가벼운 모델로 바뀌어 정확도가 낮아지고 지연이 늘어날 수 있습니다.</p></div></details>
     <details><summary>게임이 끊기면 어떻게 하나요?</summary><div><p>설정의 번역 항목에서 번역 AI를 CPU로 바꾸면 그래픽 메모리를 약 1.5GB 덜 씁니다. 번역은 약 0.7초 느려집니다.</p></div></details>
     <details><summary>상대도 앱을 깔아야 하나요?</summary><div><p>아니요. 상대에게는 평소처럼 음성으로 들립니다.</p></div></details>
-    <details><summary>팀원이 하는 말도 한국어로 들리나요?</summary><div><p>아직은 아닙니다. 지금 버전은 내가 하는 말만 번역해 보냅니다. 팀원 말을 한국어로 들려주는 기능은 개발 중이고, 출시일은 정해지지 않았습니다.</p></div></details>
+    <details><summary>친구가 하는 말도 한국어로 들리나요?</summary><div><p>윈도우에서 디스코드로 통화할 때 들립니다. 앱에서 친구 말 번역을 켜면 디스코드에서 나는 말을 한국어로 바꿔 내 헤드셋에 읽어 줍니다. 아직 시험 기능이라 여러 명이 겹쳐 말하면 놓치거나, 게임 용어를 잘못 옮길 수 있습니다.</p><p>게임 안 보이스챗으로 들어오는 말과 맥은 아직 지원하지 않습니다.</p></div></details>
     <details><summary>어떤 언어를 지원하나요?</summary><div><p>영어(미국·영국), 중국어(간체·번체), 일본어, 러시아어, 베트남어, 태국어, 인도네시아어, 필리핀어, 스페인어, 포르투갈어(브라질), 프랑스어, 독일어, 터키어, 아랍어, 한국어입니다.</p></div></details>
   </div>
 </div></section>
@@ -143,7 +144,7 @@
   <p>Britok은 Riot Games, Facepunch Studios, Discord와 제휴하거나 이들의 승인을 받은 제품이 아닙니다. 게임과 서비스 이름은 각 권리자의 상표입니다.</p>
   <p>VB-CABLE is a donationware, all participations are welcome. <a href="https://www.vb-cable.com">www.vb-cable.com</a></p>
 </div></footer>
-<script src="config.js?v=3"></script>
-<script src="main.js?v=3"></script>
+<script src="config.js?v=4"></script>
+<script src="main.js?v=4"></script>
 </body>
 </html>

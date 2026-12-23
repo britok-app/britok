@@ -60,6 +60,7 @@
     if (cur) { cur.classList.add('first'); grid.prepend(cur); }
   }
   for (const n of $$('[data-ver]')) n.textContent = C.version || '';
+  for (const n of $$('[data-size]')) { const s = (C[n.dataset.size] || {}).size; if (s) n.textContent = s; }
 
   /* ---------------------------------------------------------------- 문의·저장소 링크 */
   for (const a of $$('[data-contact]')) {
@@ -71,18 +72,18 @@
   /* ---------------------------------------------------------------- 첫 화면: 다리를 건너는 말 */
   const stage = document.getElementById('stage');
   if (!stage) return;
-  // ko → out 은 앱을 시험하면서 실제로 나온 결과입니다.
-  // back → backKo (팀원 말 → 한국어) 는 아직 개발 중인 기능의 예시라서 화면에도 '개발 중인 기능 예시'를 붙입니다.
+  // ko → out, back → backKo 모두 앱의 번역 경로를 돌려서 실제로 나온 결과입니다 (2026-12-23).
+  // back 은 디스코드 친구 말 번역이라 화면에 '시험 기능'을 붙입니다.
   const LINES = [
-    { ko: '미드에 한 명 보여', to: '영어', lang: 'en', out: "There's one spotted in mid.", back: 'Got it. I will smoke mid.', backKo: '알겠어. 미드에 연막 칠게.' },
-    { ko: '오퍼 있으니까 미드 조심해', to: '중국어', lang: 'zh-Hans', out: '有大狙，中路要小心。', back: '收到，我们走B吧。', backKo: '알았어, 우리 B로 가자.' },
+    { ko: '미드에 한 명 보여', to: '영어', lang: 'en', out: 'One mid.', back: "Got it. I'll smoke mid.", backKo: '알겠어. 내가 미드에 연막 칠게.' },
+    { ko: '오퍼 있으니까 미드 조심해', to: '중국어', lang: 'zh-Hans', out: '有大狙，中路要小心。', back: '收到，我们走B吧。', backKo: '알겠어. B로 가자!' },
     { ko: '나 체력 10 남았어. 힐 좀 줘', to: '일본어', lang: 'ja', out: '俺のHPは10残ってる。ヒールをちょっとくれ。', back: '了解、今行く。', backKo: '알겠어, 지금 갈게.' },
   ];
   const NS = 'http://www.w3.org/2000/svg';
   const W = 1200, BASE = 268, L0 = 40, R0 = 1160, PEAK = 16;
   const bars = document.getElementById('bars'), dot = document.getElementById('dot'), glow = document.getElementById('glow');
   const src = document.getElementById('src'), out = document.getElementById('out');
-  const toA = document.getElementById('to-a');
+  const toA = $$('[data-to]');
   const srcL = document.getElementById('src-l'), outL = document.getElementById('out-l'), backTag = document.getElementById('back-tag');
   const btn = document.getElementById('stage-btn');
   const N = 57, B = [];
@@ -118,9 +119,9 @@
     src.textContent = back ? l.backKo : l.ko;
     out.textContent = back ? l.back : l.out; out.lang = l.lang;
     srcL.textContent = back ? '내가 듣는 음성, 한국어' : '내가 한 말, 한국어';
-    outL.textContent = (back ? '팀원이 한 말, ' : '팀원이 듣는 음성, ') + l.to;
+    outL.textContent = (back ? '친구가 한 말, ' : '팀원이 듣는 음성, ') + l.to;
     backTag.hidden = !back;
-    toA.textContent = l.to;
+    for (const n of toA) n.textContent = l.to;
   }
   const T = { say: 2.0, cross: 0.79, play: 2.6, rest: 0.9 };
   const TOTAL = T.say + T.cross + T.play + T.rest;
