@@ -1,1 +1,1 @@
-{"format":1,"serial":2,"made":"2026-12-23","app":{"latest":"0.3.6","url":"https://britok-app.github.io/britok/","note":"0.3.6부터 내 목소리로 말하기는 목소리 보내기를 켠 계정에서만 쓸 수 있어요. 함께 배우기와 도움 포인트가 생겼어요"},"asr":{}}
+{"format":1,"serial":3,"made":"2026-12-25","app":{"latest":"0.3.7","url":"https://britok-app.github.io/britok/","note":"스킬 콜 번역이 정확해지고 음량 조절이 생겼어요. 다음부터는 앱 안에서 바로 업데이트돼요","setup":{"size":234751747,"sha256":"92e0f51103d47d3a6280881ea4b217180d46e854e532fc99935071cbf8b54713","sig":"6O29nqa1PWCJhL+/4tXs7wc0dmHyohYLjN1lgsjPYmPWF7JHHHKznU4tVo5Ma0U+u6ElP8ToQx8FCiVwdJ58Bw=="}},"asr":{}}
