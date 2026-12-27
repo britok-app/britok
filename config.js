@@ -6,7 +6,7 @@
 window.BRITOK = {
   owner: 'britok-app',
   repo: 'britok',
-  version: '0.3.11',
+  version: '0.3.12',
   contact: '',
   win: { file: 'Britok-Setup-x64.exe', size: '215MB', ready: true },
   mac: { file: 'Britok-mac-arm64.dmg', size: '', ready: false },
