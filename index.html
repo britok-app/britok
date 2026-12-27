@@ -3,171 +3,73 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Britok | 한국어를 영어로, 영어는 한국어로</title>
-<meta name="description" content="언어는 벽이 아닙니다. 다리입니다. 한국어로 말하면 상대 언어 음성으로 바꿔 게임 보이스챗과 디스코드에 보내고, 디스코드 친구 말은 한국어로 들려주는 PC 앱입니다.">
-<meta name="theme-color" content="#ffffff">
-<link rel="icon" href="assets/favicon.ico" sizes="any">
-<link rel="icon" href="assets/icon.svg" type="image/svg+xml">
-<link rel="apple-touch-icon" href="assets/icon-512.png">
+<title>Britok | 게임 보이스챗 통역</title>
+<meta name="description" content="한국어로 말하면 상대 언어 음성으로 바꿔 게임 보이스챗과 디스코드에 보내고, 디스코드 친구 말은 한국어로 들려주는 PC 앱입니다.">
+<meta name="theme-color" content="#0d0f0f">
+<link rel="icon" href="assets/favicon.ico?v=311" sizes="any">
+<link rel="icon" href="assets/icon.svg?v=311" type="image/svg+xml">
+<link rel="apple-touch-icon" href="assets/icon-512.png?v=311">
 <link rel="preload" href="assets/pretendard.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="assets/seed.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="style.css?v=11">
+<link rel="stylesheet" href="style.css?v=311">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Britok | 한국어를 영어로, 영어는 한국어로">
-<meta property="og:description" content="언어는 벽이 아닙니다. 다리입니다. 게임 보이스챗과 디스코드에서 쓰는 음성 번역 앱, 윈도우 베타.">
-<meta property="og:image" content="https://britok-app.github.io/britok/assets/og.jpg?v=3">
+<meta property="og:description" content="게임 보이스챗과 디스코드에서 쓰는 음성 번역 앱, 윈도우 베타.">
+<meta property="og:image" content="https://britok-app.github.io/britok/assets/og.jpg?v=311">
 <meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="live.css?v=311">
 </head>
-<body>
+<body data-page="index">
 <a class="skip" href="#main">본문으로 건너뛰기</a>
-<header class="top"><div class="wrap">
-  <a class="logo" href="./" aria-label="Britok 첫 화면"><img class="i" src="assets/icon.svg" alt="" width="30" height="30"><img class="w" src="assets/wordmark_dark.svg" alt="" width="73" height="22"></a>
-  <span class="beta">베타</span>
-  <nav class="nav" aria-label="주요 메뉴">
-    <a class="opt" href="./#how">작동 방식</a>
-    <a class="opt" href="./#voice">목소리</a>
-    <a href="guide.html">설치 안내</a>
-    <a class="go" href="./#download">다운로드</a>
-  </nav>
-</div></header>
-<main id="main">
-<section class="hero" id="stage">
-  <div class="wrap">
-    <h1><span class="sr">한국어를 영어로, 영어는 한국어로</span><span class="hl" aria-hidden="true"><span class="w">한국어를</span> <span class="w"><span data-to>영어</span>로,</span></span><span class="hl r" aria-hidden="true"><span class="w"><span data-to>영어</span>는</span> <span class="w">한국어로</span></span></h1>
-    <svg class="bridge" id="bridge" viewBox="0 0 1180 250" preserveAspectRatio="none" aria-hidden="true" focusable="false"><path class="arch" d="M5 250 Q590 -238 1175 250" stroke-width="10"/></svg>
-  </div>
-  <div class="deck"></div>
-  <div class="wrap strip">
-    <div class="end in"><span id="src-l">내가 한 말, 한국어</span><b id="src">미드에 한 명 보여</b></div>
-    <div class="end out"><span id="out-l">팀원이 듣는 음성, 영어</span><b id="out" lang="en">One mid.</b></div>
-    <div class="stage-ctl">
-      <button class="stage-btn" id="sound-btn" type="button" aria-pressed="false" hidden>소리로 듣기</button>
-      <button class="stage-btn ghost" id="stage-btn" type="button" hidden>움직임 멈추기</button>
-      <span class="stage-note" id="stage-note" role="status"></span>
-    </div>
-    <div class="stage-get">
-      <div class="dl" data-dl="top"></div>
-      <p class="stage-note" id="get-note" data-desktop>무료 베타 <span data-ver></span> · 윈도우 10/11 64비트</p>
-      <p class="stage-note" data-mobile hidden>PC용 앱입니다. PC에서 이 주소를 열어 받아 주세요.</p>
-    </div>
-  </div>
-</section>
-
-<section class="lead"><div class="wrap">
-  <p class="motto">언어는 벽이 아닙니다.<br>다리입니다.</p>
-  <div class="lead-r">
-    <p class="lede">한국어로 말하고 멈추면 17개 언어 중 고른 언어의 음성으로 바꿔 게임 보이스챗과 디스코드에 보냅니다. 디스코드와 게임 음성 채팅에서 들리는 말은 한국어로 읽어 줍니다(윈도우, 시험 기능).</p>
-    <div class="lead-get">
-      <div class="dl" data-dl="hero"></div>
-      <p class="dl-note" data-desktop>베타 <span data-ver></span> · 무료 · 윈도우 10/11 64비트. 맥은 준비 중입니다</p>
-      <p class="dl-note" data-mobile hidden>PC용 앱입니다. 윈도우나 맥에서 이 주소를 열어 받아 주세요.</p>
-    </div>
-  </div>
-</div></section>
-
-<section class="look"><div class="wrap">
-  <figure class="shot main">
-    <img src="assets/app-main.jpg?v=9" width="2168" height="1402" alt="Britok 앱 화면. 위쪽 왼편 민트색 면에 내가 말하는 언어 한국어, 오른편 파란색 면에 상대가 듣는 언어 영어가 있고, 가운데 다리 그림 위에 마이크 버튼이 있습니다. 아래에는 나와 친구의 번역 기록, 그리고 목소리, 말하는 방식, 게임, 친구 말 번역 설정이 보입니다.">
-    <figcaption>실제 앱 화면입니다. 번역 기록은 예시로 넣었습니다.</figcaption>
-  </figure>
-</div></section>
-
-<section class="sec" id="both"><div class="wrap">
-  <div class="sec-h"><h2>가는 말, 오는 말</h2>
-  <p>다리는 양쪽에서 건널 수 있어야 합니다. 내 말은 게임과 디스코드로 나가고, 디스코드 친구와 게임 팀원의 말은 한국어로 돌아옵니다.</p></div>
-  <div class="lanes">
-    <div class="lane go"><h3>내 말이 팀원에게</h3><p>한국어로 말하고 멈추면 팀원에게 영어, 중국어, 일본어 등 고른 언어의 음성으로 들립니다.</p><b>지금 베타에서 사용</b></div>
-    <div class="lane back"><h3>친구 말이 나에게</h3><p>디스코드에서 친구가, 0.3.8부터는 게임 음성 채팅에서 팀원이 자기 언어로 말하면 내 헤드셋에 한국어 음성으로 읽어 줍니다. 게임에서 듣는 방법은 <a href="guide.html#connect">설치 안내</a>에 있습니다.</p><b>시험 기능, 윈도우에서 디스코드와 게임</b></div>
-  </div>
-</div></section>
-
-<section class="sec" id="how"><div class="wrap">
-  <div class="sec-h"><h2>말이 끝나고 첫 소리까지, 약 0.8초</h2>
-  <p>문장이 끝난 게 분명하면 침묵을 다 기다리지 않고 바로 번역해서 보냅니다.</p></div>
-  <div class="time">
-    <ol class="time-bar">
-      <li><b>말 끝 확인</b><span>약 0.2초</span></li>
-      <li><b>음성 인식</b><span>약 0.24초</span></li>
-      <li><b>번역</b><span>약 0.13초</span></li>
-      <li><b>음성 합성 첫 소리</b><span>약 0.2초</span></li>
-    </ol>
-    <p class="time-foot">RTX 4060, Ryzen 7 9800X3D PC에서 합성한 한국어 문장 10개를 영어로 보낸 시험의 <strong>평균 0.79초, 최대 0.90초</strong>입니다. 언어와 PC 성능에 따라 달라지고, 게임이 그래픽 메모리를 거의 다 쓰면 더 걸립니다. 실제 게임 보이스챗 시험은 아직 진행 전입니다.</p>
-  </div>
-  <table class="tbl">
-    <thead><tr><th scope="col">어디에서</th><th scope="col">어떻게 연결하나요</th></tr></thead>
-    <tbody>
-      <tr><th scope="row">디스코드</th><td>입력 장치를 <b>CABLE Output</b>으로, 입력 모드를 <b>음성 감지</b>로 바꿉니다.</td></tr>
-      <tr><th scope="row">발로란트</th><td>소리 설정의 음성 채팅 입력 장치를 <b>CABLE Output</b>으로 바꿉니다. 팀 보이스는 게임 규칙상 말하기 키를 누르고 있어야 하고, 앱이 키를 대신 눌러 주지 않습니다. 팀원 말은 음성 채팅 출력 장치를 따로 고르거나, 게임 소리에서 받아 한국어로 들을 수 있습니다(0.3.8부터, 시험 기능).</td></tr>
-      <tr><th scope="row">러스트</th><td>Steam 음성 입력 장치를 <b>CABLE Output</b>으로 바꾸고, 게임 조작 옵션에서 <b>AUTO TRANSMIT VOICE</b>를 켭니다.</td></tr>
-    </tbody>
-  </table>
-  <p class="cap">상대에게는 번역한 음성만 나갑니다. 원래 목소리를 함께 보내는 것은 설정에서 켤 때만입니다.</p>
-</div></section>
-
-<section class="sec" id="voice"><div class="wrap">
-  <div class="sec-h"><h2>번역한 말도 내 목소리로</h2>
-  <p>문장 20개를 소리 내어 읽으면 내 목소리로 외국어를 말합니다. 학습 녹음과 목소리 특징은 이 PC에만 저장되고, 앱에서 언제든 지울 수 있습니다. 0.3.9부터는 ‘목소리 보내기’를 켜지 않아도 ‘내 목소리로 말하기’를 쓸 수 있고, 첫 화면에서 ‘내 목소리’와 ‘기본 목소리’를 바로 바꿉니다. 0.3.8부터는 말투는 그대로 두고 성별만 바꾼 내 목소리도 고를 수 있고, 바꾼 목소리도 이 PC에만 둡니다.</p></div>
-  <div class="voice">
-    <div class="voice-a">
-      <h3 class="cast-h">녹음 없이 쓰는 캐릭터 목소리 6종</h3>
-      <div id="cast-ui" hidden>
-        <div class="seg" id="cast-lang" role="group" aria-label="들어 볼 언어"></div>
-        <p class="cast-say"><span id="cast-say-l"></span><b id="cast-say"></b></p>
-      </div>
-      <ul class="cast" id="cast">
-        <li data-voice="doyun"><b>도윤</b><span class="d">낮고 차분한 30대 남성</span></li>
-        <li data-voice="jiho"><b>지호</b><span class="d">나른하고 쿨한 20대 남성</span></li>
-        <li data-voice="minjun"><b>민준</b><span class="d">밝고 힘 있는 20대 남성</span></li>
-        <li data-voice="yuna"><b>유나</b><span class="d">허스키하고 시원시원한 20대 여성</span></li>
-        <li data-voice="seoyeon"><b>서연</b><span class="d">또렷하고 침착한 20대 여성</span></li>
-        <li data-voice="hana"><b>하나</b><span class="d">부드럽고 상냥한 20대 여성</span></li>
-      </ul>
-      <p class="cap">모두 AI로 만든 음성이며 실존 인물을 따라 하지 않았습니다. 들어 보는 음성은 앱이 번역하고 만든 것 가운데 고른 예시라서, 문장에 따라 다르게 들릴 수 있습니다.</p>
-    </div>
-    <div class="voice-b">
-      <figure class="shot"><img src="assets/app-voice.jpg?v=8" width="2168" height="1402" loading="lazy" alt="목소리 학습 화면. 스무 문장 가운데 세 번째 문장을 읽는 중이고, 듣고 있어요 표시와 소리 크기 막대가 보입니다."><figcaption>목소리 학습 화면입니다. 문장마다 잘 들렸는지 바로 확인해 줍니다. 그림 속 소리 막대는 예시입니다.</figcaption></figure>
-      <div class="voice-n">
-        <p class="need"><b>윈도우와 NVIDIA 그래픽카드(메모리 4GB 이상, 드라이버 576 이상)가 필요합니다.</b> 음성 팩 약 1.4GB는 앱 안에서 한 번만 받습니다. 조건이 안 맞는 PC에서는 기본 목소리로 똑같이 번역해 보냅니다.</p>
-        <p class="cap">내 목소리와 캐릭터 목소리는 9개 언어(영어, 중국어, 일본어, 한국어, 러시아어, 스페인어, 포르투갈어, 프랑스어, 독일어)를 말하고, 나머지 언어는 기본 목소리로 나갑니다.</p>
-      </div>
-    </div>
-  </div>
-</div></section>
-
-<section class="get" id="download"><div class="wrap">
-  <div class="sec-h"><h2>다운로드</h2>
-  <p>설치 파일은 <span data-size="win">214MB</span>입니다. 처음 켜면 앱 안에서 필요한 파일 약 4.9GB(그래픽 메모리가 6GB보다 작으면 약 3.7GB, NVIDIA 그래픽카드가 없으면 약 2GB)를 한 번만 더 받습니다.</p></div>
-  <div class="mobile-get" data-mobile hidden><p class="dl-note">휴대전화에서는 설치할 수 없습니다. PC에서 받아 주세요.</p></div>
+<header class="top"><div class="wrap"><a class="logo" href="./" aria-label="Britok 첫 화면, 목소리를 잇는 다리"><svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="35" height="35" viewBox="18 34 476 444"><path d="M76 369 Q256 -160 436 369" fill="none" stroke="#f4f6f1" stroke-width="36" stroke-linecap="round"/><path d="M57 374H455" fill="none" stroke="#f4f6f1" stroke-width="40" stroke-linecap="round"/><g fill="#dfff45"><rect x="130" y="270" width="34" height="62" rx="17"/><rect x="185" y="211" width="34" height="121" rx="17"/><rect x="239" y="181" width="34" height="151" rx="17"/><rect x="293" y="245" width="34" height="87" rx="17"/><rect x="348" y="266" width="34" height="66" rx="17"/></g></svg>Britok</a><nav class="nav" id="main-nav" aria-label="주요 메뉴"><a href="./#both">통역 방식</a><a href="./#voice">목소리 듣기</a><a href="./#how">게임 연결</a><a href="./#faq">자주 묻는 질문</a><a href="guide.html" >설치 안내</a></nav><a class="get-nav" href="./#download"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" ><path d="M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4"/></svg><span class="wide">다운로드</span><span class="slim">PC 설치</span></a><button class="mobileMenu" aria-label="메뉴 열기" aria-expanded="false" aria-controls="main-nav" type="button"><svg width="23" height="23" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" ><path d="M3 6h18M3 12h18M3 18h18"/></svg></button></div></header><main id="main"><section id="live8" aria-labelledby="headline" class="wrap" data-active="0"><div class="bill" id="stage"><div class="lead"><p class="kicker">게임 보이스챗 통역</p><h1 id="headline">한국어로 말해도 <br>팀원에겐 영어로<span>.</span></h1><p class="deck">디스코드와 게임에서 내 말은 영어로, <br>팀원의 답은 한국어로 들을 수 있어요.</p><p class="trial-label">팀원 말 듣기는 윈도우에서 시험 중입니다.</p><div class="intro-actions"><a class="get-now" href="./#download"><svg width="18" height="18" aria-hidden="true" viewBox="0 0 20 20" fill="currentColor"><path d="M1 1h8.4v8.4H1zm9.6 0H19v8.4h-8.4zM1 10.6h8.4V19H1zm9.6 0H19V19h-8.4z"/></svg>윈도우용 무료 다운로드</a><a class="intro-link" href="./#both">사용법<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" ><path d="M4 12h16m-7-7 7 7-7 7"/></svg></a></div><p class="download-hint" id="get-note">Windows 10 · 11 &nbsp; / &nbsp; 첫 실행 시 2~4.9GB 추가 설치 · PC 재시작</p></div>
+<div class="duet" id="bridge"><div class="portraits"><div class="person own"><img src="assets/live-0.jpg" fetchpriority="high" alt="헤드셋을 쓰고 말하는 나, 가상 인물"></div><div class="person opp"><img src="assets/live-1.jpg" fetchpriority="high" alt="헤드셋을 쓴 해외 팀원, 가상 인물"></div><div class="splice" aria-hidden="true"><svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="35" height="35" viewBox="18 34 476 444"><path d="M76 369 Q256 -160 436 369" fill="none" stroke="#f4f6f1" stroke-width="36" stroke-linecap="round"/><path d="M57 374H455" fill="none" stroke="#f4f6f1" stroke-width="40" stroke-linecap="round"/><g fill="#dfff45"><rect x="130" y="270" width="34" height="62" rx="17"/><rect x="185" y="211" width="34" height="121" rx="17"/><rect x="239" y="181" width="34" height="151" rx="17"/><rect x="293" y="245" width="34" height="87" rx="17"/><rect x="348" y="266" width="34" height="66" rx="17"/></g></svg></div></div>
+<div class="subtitle"><button class="sub ownline" type="button"><span class="spoken" id="src-l"></span><strong lang="ko" id="src"></strong></button><button class="sub otherline" type="button"><span class="spoken" id="out-l"></span><strong lang="en" id="out"></strong></button></div></div></div><section class="tape" aria-label="게임 통역 예시 플레이어"><div class="transport"><button type="button" class="transport-play" id="sound-btn" aria-label="대화 재생"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="fill:currentColor;stroke:currentColor"><path d="M7 4.5v15l12-7.5z"/></svg></button><button type="button" class="transport-title" id="stage-btn"><b>대화 들어보기</b><span class="clock"></span></button></div>
+<div class="timeline"><div class="track"><canvas width="1380" height="82" aria-hidden="true"></canvas><input type="range" class="seek" aria-label="대화 재생 위치" min="0" max="1000" step="1" value="0"></div><div class="parts" role="group" aria-label="듣고 싶은 구간"><button type="button" data-i="0"><span>내 말</span></button><button type="button" data-i="1"><span>영어 통역</span></button><button type="button" data-i="2"><span>팀원 답변</span></button><button type="button" data-i="3"><span>한국어 통역</span></button></div></div>
+<div class="tweaks"><div class="tone" role="group" aria-label="말투"><button type="button" data-t="0" aria-pressed="true">다급하게</button><button type="button" data-t="1" aria-pressed="false">차분하게</button></div><details class="mixer"><summary aria-label="음량과 재생 속도" title="음량과 재생 속도"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" ><path d="M3 7h3m5 0h10M3 17h10m5 0h3M6 7a2.5 2.5 0 1 0 5 0 2.5 2.5 0 1 0-5 0m7 10a2.5 2.5 0 1 0 5 0 2.5 2.5 0 1 0-5 0"/></svg><span>재생 설정</span></summary><div class="mixpane"><div class="mix-head"><b>재생 설정</b><button type="button" aria-label="재생 설정 닫기"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" ><path d="M5 5l14 14M19 5 5 19"/></svg></button></div><div class="vol" data-ch="0"><button class="mute" aria-label="전체 음소거" type="button"></button><label>전체<input type="range" aria-label="전체 음량" value="80" min="0" max="100"></label><output></output></div><div class="vol" data-ch="1"><button class="mute" aria-label="내 말 음소거" type="button"></button><label>내 말<input type="range" aria-label="내 말 음량" value="100" min="0" max="100"></label><output></output></div><div class="vol" data-ch="2"><button class="mute" aria-label="팀원 말 음소거" type="button"></button><label>팀원 말<input type="range" aria-label="팀원 말 음량" value="100" min="0" max="100"></label><output></output></div><label class="speed-select">재생 속도<select aria-label="재생 속도"><option value="0.85">0.85×</option><option value="0.9">0.9×</option><option value="0.95">0.95×</option><option value="1" selected>1×</option><option value="1.05">1.05×</option><option value="1.1">1.1×</option><option value="1.2">1.2×</option></select></label></div></details></div><div role="status" class="sr" id="spoken-label"></div></section><div class="fine"><p id="stage-note">가상 인물과 미리 합성한 대화입니다. 실제 통역 속도와 다릅니다.</p><a href="./#how">게임별 연결 방법과 시험 범위 <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" ><path d="M4 12h16m-7-7 7 7-7 7"/></svg></a></div><p id="error" role="alert"></p></section><section class="feature11" id="both"><div class="wrap divider11"><div class="feature-intro"><p class="eyebrow">양방향 통역</p><h2>말할 때와 들을 때,<br>이렇게 설정하세요.</h2><div class="direction"><h3><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" ><path d="M9 6a3 3 0 0 1 6 0v6a3 3 0 0 1-6 0zM5.5 11a6.5 6.5 0 0 0 13 0M12 18v4"/></svg>내 말 보내기</h3><p>마이크에 한국어로 말하면 브리톡이 선택한 언어로 바꿔 보냅니다. 상대는 앱을 설치할 필요가 없어요.</p></div><div class="direction"><h3><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" ><path d="M3 15v-3a9 9 0 0 1 18 0v3M3 14c0-1 1-2 2-2h2v8H5a2 2 0 0 1-2-2zM21 14a2 2 0 0 0-2-2h-2v8h2a2 2 0 0 0 2-2z"/></svg>팀원 말 듣기</h3><p>윈도우에서 ‘친구 말 번역’을 켜고 언어를 고르면 팀원의 말을 한국어로 들을 수 있습니다. 아직 시험 중인 기능입니다.</p></div><a class="inline-link" href="./#how">게임에 연결하는 법<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" ><path d="M4 12h16m-7-7 7 7-7 7"/></svg></a></div><figure class="app-shot"><button type="button" aria-label="통역 앱 화면 크게 보기" data-zoom="main"><span class="shot-crop"><img src="assets/app-main-design.jpg" width="1100" height="740" loading="lazy" alt="언어와 친구 말 번역 설정을 보여 주는 예시 화면. 실제 설치판과 다릅니다."></span><span class="zoom-cue"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" ><path d="M5 19 19 5M6 5h13v13"/></svg>크게 보기</span></button><figcaption>화면 예시입니다. 실제 설치판과 다릅니다.</figcaption></figure></div></section><section id="voice" class="voices11"><div class="wrap divider11"><div class="voiceIntro"><p class="eyebrow">목소리 듣기</p><h2>같은 대사로 <br>비교해 보세요.</h2><p>설치판의 캐릭터 목소리는 6종입니다. 하린과 다은은 미리 듣기용 시험 음성으로 설치판에는 포함되지 않습니다.</p><div id="cast-ui" hidden><div class="seg" id="cast-lang" role="group" aria-label="들어 볼 언어"></div><div class="cast-say" aria-live="polite"><span id="cast-say-l"></span><strong id="cast-say"></strong></div><label class="cast-volume">미리 듣기 음량<input type="range" value="80" id="sample-vol" min="0" max="100" oninput="change(0,this.value)"><output id="sample-out">80%</output></label></div></div><div class="castlist"><ul class="cast" id="cast">
+        <li data-voice="live_harin"><b>하린</b><span class="d"><span class="trial-voice">시험</span>부드럽고 편안한 대화</span></li>
+        <li data-voice="live_daeun"><b>다은</b><span class="d"><span class="trial-voice">시험</span>짧고 선명한 게임 지시</span></li>
+        <li data-voice="doyun"><b>도윤</b><span class="d">낮고 차분한 저음</span></li>
+        <li data-voice="jiho"><b>지호</b><span class="d">힘을 뺀 낮은 목소리</span></li>
+        <li data-voice="minjun"><b>민준</b><span class="d">밝고 힘 있는 목소리</span></li>
+        <li data-voice="yuna"><b>유나</b><span class="d">살짝 거친 중저음</span></li>
+        <li data-voice="seoyeon"><b>서연</b><span class="d">또렷하고 침착한 말투</span></li>
+        <li data-voice="hana"><b>하나</b><span class="d">부드럽고 가벼운 음색</span></li>
+      </ul><p class="caption11">모두 가상의 목소리입니다. 한국어·영어는 CPU 합성 시험 음원으로 설치판과 소리가 다를 수 있습니다. 일본어·중국어는 6종만 미리 들을 수 있습니다.</p></div>
+<details class="myvoice"><summary>내 목소리로 통역하려면?</summary><div class="ownvoice"><div><h3>목소리 학습은 별도로 켭니다.</h3><p>앱에서 20문장을 읽고 자신의 목소리를 학습합니다. 학습과 서버로 목소리를 보내는 선택 동의는 서로 다른 기능입니다.</p><p>내 목소리와 캐릭터 목소리에는 윈도우와 NVIDIA 그래픽카드(메모리 4GB 이상, 드라이버 576 이상), 약 1.4GB의 음성 팩이 필요합니다. 조건에 맞지 않으면 기본 목소리로 번역합니다.</p><p>내 목소리와 캐릭터 목소리는 한국어, 영어, 중국어, 일본어, 러시아어, 스페인어, 포르투갈어, 프랑스어, 독일어를 지원합니다. 다른 언어는 기본 목소리로 나갑니다.</p><a href="privacy.html" class="inline-link">녹음과 데이터 처리<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" ><path d="M4 12h16m-7-7 7 7-7 7"/></svg></a></div><figure class="app-shot"><button type="button" data-zoom="voice" aria-label="목소리 학습 안내 크게 보기"><img src="assets/app-voice-design.jpg" loading="lazy" width="1100" height="740" alt="목소리 학습 예시 화면. 실제 설치판과 다릅니다."><span class="zoom-cue"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" ><path d="M5 19 19 5M6 5h13v13"/></svg>크게 보기</span></button><figcaption>화면 예시입니다. 실제 설치판과 다릅니다.</figcaption></figure></div></details></div></section><section id="how" class="connect11"><div class="wrap divider11"><div><p class="eyebrow">게임 연결</p><h2>어디에서 <br>대화하시나요?</h2><div class="connect9" role="group" aria-label="사용 중인 서비스"><button aria-pressed="true" onclick="connect9(0)">디스코드<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" ><path d="M4 12h16m-7-7 7 7-7 7"/></svg></button><button aria-pressed="false" onclick="connect9(1)">발로란트<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" ><path d="M4 12h16m-7-7 7 7-7 7"/></svg></button><button aria-pressed="false" onclick="connect9(2)">러스트<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" ><path d="M4 12h16m-7-7 7 7-7 7"/></svg></button></div></div><div class="howguide9" aria-live="polite"><div ><h3>디스코드 연결</h3><p class="route11">음성 및 비디오에서</p><dl><dt>내 말 보내기 <small>설정 안내 · 실전 송신 미검증</small></dt><dd>입력 장치로 <b>CABLE Output</b>을 고릅니다. 입력 모드는 <b>음성 감지</b>로 바꿔 주세요.</dd><dt>팀원 말 듣기 <small>시험 기능 · 실전 수신 미검증</small></dt><dd>윈도우에서 ‘친구 말 번역’을 켜고 디스코드를 고르세요. 여러 명이 동시에 말하면 일부가 누락될 수 있습니다.</dd></dl><a class="inline-link" href="guide.html#discord">자세한 설정 보기<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" ><path d="M4 12h16m-7-7 7 7-7 7"/></svg></a></div><div hidden><h3>발로란트 연결</h3><p class="route11">설정 → 소리 → 음성 채팅</p><dl><dt>내 말 보내기 <small>설정 안내 · 실전 송신 미검증</small></dt><dd>입력 장치를 <b>CABLE Output</b>으로 바꿉니다. 팀 보이스는 게임의 말하기 키를 직접 눌러야 합니다.</dd><dt>팀원 말 듣기 <small>시험 기능 · 실전 수신 미검증</small></dt><dd>팀원 음성만 별도 장치로 보내거나 게임 소리에서 듣도록 설정합니다.</dd></dl><a class="inline-link" href="guide.html#valorant">자세한 설정 보기<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" ><path d="M4 12h16m-7-7 7 7-7 7"/></svg></a></div><div hidden><h3>러스트 연결</h3><p class="route11">Steam → 음성 설정</p><dl><dt>내 말 보내기 <small>설정 안내 · 실전 송신 미검증</small></dt><dd>입력 장치를 <b>CABLE Output</b>으로 바꾸고, 게임 내 조작 설정에서 <b>AUTO TRANSMIT VOICE</b>를 켭니다.</dd><dt>팀원 말 듣기 <small>시험 기능 · 실전 수신 미검증</small></dt><dd>게임에서 나는 소리를 번역할 수 있게 설정하는 시험 기능입니다.</dd></dl><a class="inline-link" href="guide.html#rust">자세한 설정 보기<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" ><path d="M4 12h16m-7-7 7 7-7 7"/></svg></a></div></div></div></section><section class="get" id="download"><div class="wrap">
+  <div class="sec-h"><h2>윈도우에서 시작하세요.</h2>
+  <p>무료 베타 <span data-ver></span> 설치 파일은 <span data-size="win">215MB</span>입니다. 첫 실행 시 PC 사양에 따라 추가 파일을 한 번 내려받습니다.</p></div>
+  <div class="mobile-get" data-mobile data-copy hidden><p class="dl-note">휴대전화에서는 설치할 수 없습니다. PC에서 받아 주세요.</p></div>
   <div class="get-g" id="os-grid">
-    <div class="os" data-os="win"><h3>윈도우</h3><ul><li>윈도우 10 또는 11, 64비트</li><li>NVIDIA 그래픽카드가 없어도 실행됩니다. 있으면 더 빠릅니다</li><li>가상 마이크 VB-CABLE은 앱 안내에 따라 설치하고, PC를 한 번 다시 시작합니다</li></ul><div class="dl" data-dl="win"></div></div>
+    <div class="os" data-os="win"><h3>윈도우</h3><ul><li>윈도우 10 또는 11, 64비트</li><li>추가 설치 약 4.9GB · 그래픽 메모리 6GB 미만은 약 3.7GB · NVIDIA 그래픽카드가 없으면 약 2GB</li><li>가상 마이크 VB-CABLE은 앱 안내에 따라 설치하고, PC를 한 번 다시 시작합니다</li></ul><div class="dl" data-dl="win"></div></div>
     <div class="os" data-os="mac"><h3>맥</h3><ul><li>Apple Silicon(M1 이상) 맥, 준비 중</li><li>기본 목소리만 쓸 수 있습니다</li><li>가상 마이크 BlackHole 2ch를 따로 설치합니다</li></ul><div class="dl" data-dl="mac"></div></div>
   </div>
-  <p class="dl-note">베타라서 아직 코드 서명이 없습니다. 처음 실행할 때 운영체제 경고가 나오는 것이 정상이며, 넘기는 방법은 <a href="guide.html">설치 안내</a>에 순서대로 적어 두었습니다.</p>
+  <p class="dl-note">베타 설치 파일에는 아직 코드 서명이 없어 운영체제 경고가 표시될 수 있습니다. 설치 전 주의 사항은 <a href="guide.html">설치 안내</a>에서 확인하세요.</p>
 </div></section>
 
 <section class="sec" id="faq"><div class="wrap">
   <h2>자주 묻는 질문</h2>
-  <div class="faq">
-    <details><summary>제 목소리가 서버로 올라가나요?</summary><div><p>기본은 아니요입니다. 마이크 소리는 이 PC 안에서 글자로 바꾸고 버립니다. 목소리 학습 녹음도 이 PC에만 둡니다. ‘목소리 보내기’에 따로 동의한 경우에만, 직접 고친 말과 ‘발음 가르치기’에서 읽은 말의 녹음을 보냅니다. 친구와 팀원의 목소리는 모으지 않습니다.</p><p>글자는 다릅니다. ‘함께 배우기’가 처음부터 켜져 있어서, 직접 고치거나 읽은 내 말의 <strong>글자만</strong> 보냅니다. 녹음은 보내지 않습니다. 가입 화면과 앱의 설정 → 인식 품질에서 끌 수 있고, 끄면 보낸 글자도 지웁니다. 꺼도 모든 기능을 그대로 씁니다. 켜 둔 동안에는 앱이 첫 화면에서 끌 수 있다는 것을 네 번까지 다시 알려 드립니다.</p><p>또 온라인 음성을 쓰는 언어에서는 <strong>번역된 문장</strong>이 Microsoft 음성 서비스로 전송됩니다. 이 PC의 번역 AI를 쓸 수 없을 때는 번역할 문장이 Google 번역으로 전송됩니다. 자세한 내용은 <a href="privacy.html">개인정보처리방침</a>에 있습니다.</p></div></details>
+  <div class="faq"><details><summary>몇 초 후에 상대에게 들리나요?</summary><div><p>말을 멈춘 뒤 인식, 번역, 음성 합성, 전송이 이어집니다. 이 페이지의 대화는 미리 합성한 예시입니다. 실제로 들리기까지 걸리는 시간은 PC 사양과 네트워크 상태에 따라 달라집니다.</p></div></details>
+    <details><summary>제 목소리가 서버로 올라가나요?</summary><div><p>기본 설정에서는 녹음을 보내지 않습니다. 마이크 소리는 이 PC 안에서 글자로 바꾸고 버립니다. 목소리 학습 녹음도 이 PC에만 둡니다. ‘목소리 보내기’에 따로 동의한 경우에만, 직접 고친 말과 ‘발음 가르치기’에서 읽은 말의 녹음을 보냅니다. 친구와 팀원의 목소리는 모으지 않습니다.</p><p>글자는 다릅니다. ‘함께 배우기’가 처음부터 켜져 있어서, 직접 고치거나 읽은 내 말의 <strong>글자만</strong> 보냅니다. 녹음은 보내지 않습니다. 가입 화면과 앱의 설정 → 인식 품질에서 끌 수 있고, 끄면 보낸 글자도 지웁니다. 꺼도 모든 기능을 그대로 씁니다. 켜 둔 동안에는 앱이 첫 화면에서 끌 수 있다는 것을 네 번까지 다시 알려 드립니다.</p><p>또 온라인 음성을 쓰는 언어에서는 <strong>번역된 문장</strong>이 Microsoft 음성 서비스로 전송됩니다. 이 PC의 번역 AI를 쓸 수 없을 때는 번역할 문장이 Google 번역으로 전송됩니다. 자세한 내용은 <a href="privacy.html">개인정보처리방침</a>에 있습니다.</p></div></details>
     <details><summary>제 말을 자꾸 잘못 알아들으면 어떻게 하나요?</summary><div><p>0.3.9부터 NVIDIA 그래픽카드가 있는 PC에서는 게임 말투를 배운 음성 인식 모델을 써서, 빨리 말하거나 발음을 뭉갠 콜도 더 잘 알아듣도록 했습니다. 이 모델을 가르칠 때 사용자 녹음은 쓰지 않았습니다. 그래도 잘못 알아들으면, 기록에 나온 말을 ‘이 발음이 아니에요’로 고치거나, 기록 위의 ‘발음 가르치기’에서 게임에서 자주 하는 말을 소리 내어 읽어 주세요. 한 번에 20개, 2분쯤 걸립니다. 다르게 들린 말은 맞게 읽었다고 확인하면 다음부터 그 말로 알아듣습니다. 읽을 말은 직접 적어 넣을 수도 있습니다.</p><p>두 기능은 누구나 쓸 수 있고, 고치거나 가르친 말은 이 PC에 기억합니다. 함께 배우기가 켜져 있으면 그 말의 글자를 보내고, 목소리 보내기에 동의한 경우에만 녹음도 보냅니다. 둘 다 설정에서 언제든 끌 수 있고, 끄면 보낸 것도 지웁니다.</p></div></details>
     <details><summary>다른 사람이 가르친 말도 제 앱에서 통하나요?</summary><div><p>네. 함께 배우기를 켠 여러 사람이 똑같이 고치거나 가르친 말은 글자만 모아 ‘함께 배운 말’ 표로 만들고, 앱이 켤 때 이 표를 받아 씁니다. 그래서 처음 쓰는 분도 다른 사람들이 먼저 가르쳐 둔 말을 바로 알아듣게 됩니다. 쓰는 사람이 늘수록 표가 채워집니다. 지금은 베타 초기라 표가 비어 있습니다.</p><p>표에는 글자만 들어 있고, 녹음이나 누가 가르쳤는지는 들어 있지 않습니다. 한 사람만 가르친 말은 넣지 않습니다. 내가 직접 가르친 말이 항상 먼저입니다. 표를 받아 쓰는 것은 0.3.5부터, 함께 배우기는 0.3.6부터입니다.</p></div></details>
     <details><summary>‘내 목소리로 말하기’는 누구나 쓸 수 있나요?</summary><div><p>네. 0.3.9부터는 ‘목소리 보내기’를 켜지 않아도 쓸 수 있습니다. NVIDIA 그래픽카드(메모리 4GB 이상)가 있는 PC에서 목소리를 한 번 학습하면 됩니다. 0.3.6부터 0.3.8까지는 목소리 보내기를 켜 둔 동안에만 쓸 수 있었습니다.</p><p>목소리 보내기는 직접 고치거나 읽은 내 말의 녹음을 브리톡의 음성 인식·번역 AI 학습과 품질 향상에 보내 주는 선택 기능입니다. 보내지 않아도 모든 기능을 그대로 씁니다. 켜 두었다가 끄면 보낸 녹음을 지우고, 학습해 둔 목소리는 이 PC에 그대로 남습니다.</p></div></details>
     <details><summary>도움 포인트는 무엇인가요?</summary><div><p>함께 배우기로 글자를 보내거나 목소리 보내기로 녹음을 보내 브리톡이 더 잘 알아듣게 도우면 날마다 쌓이는 점수입니다. 그날 처음 도우면 5점, 글자 한 줄 1점(하루 10줄까지), 녹음 하나 2점(하루 20개까지)입니다. 쓸 곳은 아직 준비 중이고, 기준은 바뀔 수 있습니다. 현금으로 바꿀 수는 없습니다.</p></div></details>
     <details><summary>게임에서 제재를 받을 수 있나요?</summary><div><p>Britok은 게임 파일이나 메모리를 건드리지 않고 키 입력도 대신하지 않습니다. 윈도우에는 일반 마이크처럼 보입니다. 0.3.8의 팀원 말 듣기도 게임 프로그램에 손대지 않고, 윈도우에서 나는 소리의 사본만 받습니다. 그래도 각 게임사의 공식 확인을 받은 것은 아니므로, 게임 약관은 직접 확인해 주세요.</p></div></details>
     <details><summary>그래픽카드가 없거나 AMD여도 되나요?</summary><div><p>기본 목소리로 쓸 수 있습니다. 대신 음성 인식이 더 가벼운 모델로 바뀌어 정확도가 낮아지고 지연이 늘어날 수 있습니다.</p></div></details>
-    <details><summary>게임이 끊기면 어떻게 하나요?</summary><div><p>0.3.10부터 그래픽 메모리를 절반쯤만 씁니다. 캐릭터 목소리로 말할 때 앱이 쓰는 그래픽 메모리가 RTX 4060(8GB) PC에서 4.3GB에서 2.2GB로 줄었습니다. 기본 목소리를 쓰면 0.9GB쯤입니다. 게임이 메모리를 많이 써서 모자라지면 앱이 스스로 더 비켜 줍니다.</p><p>그래픽 메모리가 8GB 이하이고 CPU가 넉넉한 PC에서는 번역 AI를 CPU에 두기 때문에, 번역이 한 문장에 0.3초쯤 늦어지고 램(RAM)을 1.3GB쯤 더 씁니다. 게임이 CPU를 많이 쓰면 한 문장에 1초쯤까지 늦어질 수 있는데, 자꾸 늦어지면 앱이 자리를 보고 그래픽카드로 옮깁니다. 설정 → 번역의 ‘번역 AI 자리’에서 그래픽카드로 바꾸면 빨라지는 대신 그래픽 메모리를 1.2GB쯤 더 씁니다.</p></div></details>
+<details><summary>게임이 끊기면 어떻게 하나요?</summary><div><p>0.3.10부터 그래픽 메모리를 절반쯤만 씁니다. 캐릭터 목소리로 말할 때 앱이 쓰는 그래픽 메모리가 RTX 4060(8GB) PC에서 4.3GB에서 2.2GB로 줄었습니다. 기본 목소리를 쓰면 0.9GB쯤입니다. 게임이 메모리를 많이 써서 모자라지면 앱이 스스로 더 비켜 줍니다.</p><p>그래픽 메모리가 8GB 이하이고 CPU가 넉넉한 PC에서는 번역 AI를 CPU에 두기 때문에, 번역이 한 문장에 0.3초쯤 늦어지고 램(RAM)을 1.3GB쯤 더 씁니다. 게임이 CPU를 많이 쓰면 한 문장에 1초쯤까지 늦어질 수 있는데, 자꾸 늦어지면 앱이 자리를 보고 그래픽카드로 옮깁니다. 설정 → 번역의 ‘번역 AI 자리’에서 그래픽카드로 바꾸면 빨라지는 대신 그래픽 메모리를 1.2GB쯤 더 씁니다.</p></div></details>
     <details><summary>상대도 앱을 깔아야 하나요?</summary><div><p>아니요. 상대에게는 평소처럼 음성으로 들립니다.</p></div></details>
-    <details><summary>친구가 하는 말도 한국어로 들리나요?</summary><div><p>윈도우에서 디스코드로 통화할 때, 0.3.8부터는 게임 음성 채팅에서도 들립니다. 앱에서 친구 말 번역을 켜면 들리는 말을 한국어로 바꿔 내 헤드셋에 읽어 줍니다. 0.3.9부터는 친구가 여자면 여자 목소리로, 남자면 남자 목소리로 읽도록 했습니다. 목소리만 듣고 고르는 것이라 틀릴 수 있고, 틀리면 기록에서 ‘친구 1’을 눌러 직접 고릅니다. 아직 시험 기능이라 여러 명이 겹쳐 말하면 놓치거나, 게임 용어를 잘못 옮길 수 있습니다.</p><p>게임에서는 음성 채팅 출력 장치를 따로 고르는 방법과, 게임 설정을 바꾸지 않고 게임 소리에서 듣는 방법이 있습니다. 하는 법은 <a href="guide.html#connect">설치 안내</a>에 있습니다. 실제 발로란트와 러스트에서는 아직 시험하지 못했습니다. 맥은 아직 지원하지 않습니다.</p></div></details>
+    <details><summary>친구가 하는 말도 한국어로 들리나요?</summary><div><p>윈도우에서 디스코드와 게임 음성 채팅의 수신을 시험하고 있습니다. 앱에서 친구 말 번역을 켜면 들리는 말을 한국어로 바꿔 내 헤드셋에 읽어 줍니다. 0.3.9부터는 친구가 여자면 여자 목소리로, 남자면 남자 목소리로 읽도록 했습니다. 목소리만 듣고 고르는 것이라 틀릴 수 있고, 틀리면 기록에서 ‘친구 1’을 눌러 직접 고릅니다. 아직 시험 기능이라 여러 명이 겹쳐 말하면 놓치거나, 게임 용어를 잘못 옮길 수 있습니다.</p><p>게임에서는 음성 채팅 출력 장치를 따로 고르는 방법과, 게임 설정을 바꾸지 않고 게임 소리에서 듣는 방법이 있습니다. 하는 법은 <a href="guide.html#connect">설치 안내</a>에 있습니다. 실제 발로란트와 러스트에서는 아직 시험하지 못했습니다. 맥은 아직 지원하지 않습니다.</p></div></details>
     <details><summary>어떤 언어를 지원하나요?</summary><div><p>영어(미국·영국), 중국어(간체·번체), 일본어, 러시아어, 베트남어, 태국어, 인도네시아어, 필리핀어, 스페인어, 포르투갈어(브라질), 프랑스어, 독일어, 터키어, 아랍어, 한국어입니다.</p></div></details>
   </div>
 </div></section>
-</main>
+</main><dialog class="previewShot" aria-labelledby="view-title"><div><b id="view-title">앱 화면 보기</b><small class="pan-hint">좌우로 밀어 보세요</small><button type="button" aria-label="화면 닫기"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" ><path d="M5 5l14 14M19 5 5 19"/></svg></button></div><img alt=""></dialog>
 <footer class="foot"><div class="wrap">
   <nav aria-label="아래쪽 메뉴"><a href="guide.html">설치 안내</a><a href="terms.html">이용약관</a><a href="privacy.html">개인정보처리방침</a><a data-contact href="#">문의·오류 신고</a></nav>
   <p>Britok은 Riot Games, Facepunch Studios, Discord와 제휴하거나 이들의 승인을 받은 제품이 아닙니다. 게임과 서비스 이름은 각 권리자의 상표입니다.</p>
   <p>VB-CABLE is a donationware, all participations are welcome. <a href="https://www.vb-cable.com">www.vb-cable.com</a></p>
 </div></footer>
-<script src="config.js?v=11"></script>
-<script src="main.js?v=11"></script>
+<script src="config.js?v=311"></script>
+<script src="live.js?v=311"></script>
+<script src="main.js?v=311"></script>
 </body>
 </html>
